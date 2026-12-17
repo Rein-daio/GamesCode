@@ -1,0 +1,2660 @@
+---- 888.8 fps (1.13 ms/frame) ----
+   0.965 ms/f       1.0 calls/f  [Frame] Present
+   0.047 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.012 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 999.5 fps (1.00 ms/frame) ----
+   0.833 ms/f       1.0 calls/f  [Frame] Present
+   0.047 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 603.2 fps (1.66 ms/frame) ----
+   1.241 ms/f       1.0 calls/f  [Frame] Present
+   0.293 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 509.9 fps (1.96 ms/frame) ----
+   1.076 ms/f       1.0 calls/f  [Frame] Present
+   0.296 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 932.3 fps (1.07 ms/frame) ----
+   0.657 ms/f       1.0 calls/f  [Frame] Present
+   0.301 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 947.0 fps (1.06 ms/frame) ----
+   0.666 ms/f       1.0 calls/f  [Frame] Present
+   0.296 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 937.6 fps (1.07 ms/frame) ----
+   0.672 ms/f       1.0 calls/f  [Frame] Present
+   0.307 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 926.2 fps (1.08 ms/frame) ----
+   0.715 ms/f       1.0 calls/f  [Frame] Present
+   0.289 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 942.2 fps (1.06 ms/frame) ----
+   0.697 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 933.3 fps (1.07 ms/frame) ----
+   0.704 ms/f       1.0 calls/f  [Frame] Present
+   0.292 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 926.3 fps (1.08 ms/frame) ----
+   0.724 ms/f       1.0 calls/f  [Frame] Present
+   0.290 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 941.2 fps (1.06 ms/frame) ----
+   0.698 ms/f       1.0 calls/f  [Frame] Present
+   0.293 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 931.3 fps (1.07 ms/frame) ----
+   0.719 ms/f       1.0 calls/f  [Frame] Present
+   0.286 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 919.8 fps (1.09 ms/frame) ----
+   0.717 ms/f       1.0 calls/f  [Frame] Present
+   0.292 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 935.5 fps (1.07 ms/frame) ----
+   0.705 ms/f       1.0 calls/f  [Frame] Present
+   0.289 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 930.3 fps (1.07 ms/frame) ----
+   0.720 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 922.1 fps (1.08 ms/frame) ----
+   0.724 ms/f       1.0 calls/f  [Frame] Present
+   0.292 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 937.3 fps (1.07 ms/frame) ----
+   0.716 ms/f       1.0 calls/f  [Frame] Present
+   0.286 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 927.9 fps (1.08 ms/frame) ----
+   0.722 ms/f       1.0 calls/f  [Frame] Present
+   0.291 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 921.0 fps (1.09 ms/frame) ----
+   0.732 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 934.2 fps (1.07 ms/frame) ----
+   0.716 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 924.4 fps (1.08 ms/frame) ----
+   0.726 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 916.3 fps (1.09 ms/frame) ----
+   0.729 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 929.4 fps (1.08 ms/frame) ----
+   0.715 ms/f       1.0 calls/f  [Frame] Present
+   0.293 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 918.4 fps (1.09 ms/frame) ----
+   0.729 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 913.9 fps (1.09 ms/frame) ----
+   0.741 ms/f       1.0 calls/f  [Frame] Present
+   0.285 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 928.4 fps (1.08 ms/frame) ----
+   0.723 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 921.5 fps (1.09 ms/frame) ----
+   0.733 ms/f       1.0 calls/f  [Frame] Present
+   0.287 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 914.7 fps (1.09 ms/frame) ----
+   0.738 ms/f       1.0 calls/f  [Frame] Present
+   0.289 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 927.3 fps (1.08 ms/frame) ----
+   0.711 ms/f       1.0 calls/f  [Frame] Present
+   0.296 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 920.6 fps (1.09 ms/frame) ----
+   0.734 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 911.7 fps (1.10 ms/frame) ----
+   0.739 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 924.8 fps (1.08 ms/frame) ----
+   0.723 ms/f       1.0 calls/f  [Frame] Present
+   0.292 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+---- 917.6 fps (1.09 ms/frame) ----
+   0.727 ms/f       1.0 calls/f  [Frame] Present
+   0.294 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 911.6 fps (1.10 ms/frame) ----
+   0.736 ms/f       1.0 calls/f  [Frame] Present
+   0.290 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 922.0 fps (1.08 ms/frame) ----
+   0.719 ms/f       1.0 calls/f  [Frame] Present
+   0.297 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 914.1 fps (1.09 ms/frame) ----
+   0.735 ms/f       1.0 calls/f  [Frame] Present
+   0.292 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 908.7 fps (1.10 ms/frame) ----
+   0.734 ms/f       1.0 calls/f  [Frame] Present
+   0.294 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 920.5 fps (1.09 ms/frame) ----
+   0.732 ms/f       1.0 calls/f  [Frame] Present
+   0.288 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 913.9 fps (1.09 ms/frame) ----
+   0.741 ms/f       1.0 calls/f  [Frame] Present
+   0.290 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 907.7 fps (1.10 ms/frame) ----
+   0.741 ms/f       1.0 calls/f  [Frame] Present
+   0.291 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 920.3 fps (1.09 ms/frame) ----
+   0.724 ms/f       1.0 calls/f  [Frame] Present
+   0.294 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 912.9 fps (1.10 ms/frame) ----
+   0.732 ms/f       1.0 calls/f  [Frame] Present
+   0.296 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 906.3 fps (1.10 ms/frame) ----
+   0.743 ms/f       1.0 calls/f  [Frame] Present
+   0.293 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 918.8 fps (1.09 ms/frame) ----
+   0.714 ms/f       1.0 calls/f  [Frame] Present
+   0.302 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 910.3 fps (1.10 ms/frame) ----
+   0.739 ms/f       1.0 calls/f  [Frame] Present
+   0.295 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 906.0 fps (1.10 ms/frame) ----
+   0.734 ms/f       1.0 calls/f  [Frame] Present
+   0.299 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 918.4 fps (1.09 ms/frame) ----
+   0.725 ms/f       1.0 calls/f  [Frame] Present
+   0.297 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 910.2 fps (1.10 ms/frame) ----
+   0.727 ms/f       1.0 calls/f  [Frame] Present
+   0.303 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.009 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 903.9 fps (1.11 ms/frame) ----
+   0.735 ms/f       1.0 calls/f  [Frame] Present
+   0.302 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 916.1 fps (1.09 ms/frame) ----
+   0.713 ms/f       1.0 calls/f  [Frame] Present
+   0.308 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 909.1 fps (1.10 ms/frame) ----
+   0.727 ms/f       1.0 calls/f  [Frame] Present
+   0.306 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 903.0 fps (1.11 ms/frame) ----
+   0.713 ms/f       1.0 calls/f  [Frame] Present
+   0.316 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 915.9 fps (1.09 ms/frame) ----
+   0.716 ms/f       1.0 calls/f  [Frame] Present
+   0.309 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 907.3 fps (1.10 ms/frame) ----
+   0.708 ms/f       1.0 calls/f  [Frame] Present
+   0.316 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 901.8 fps (1.11 ms/frame) ----
+   0.726 ms/f       1.0 calls/f  [Frame] Present
+   0.312 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.010 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 912.9 fps (1.10 ms/frame) ----
+   0.691 ms/f       1.0 calls/f  [Frame] Present
+   0.325 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 905.3 fps (1.10 ms/frame) ----
+   0.654 ms/f       1.0 calls/f  [Frame] Present
+   0.331 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 897.7 fps (1.11 ms/frame) ----
+   0.647 ms/f       1.0 calls/f  [Frame] Present
+   0.333 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.006 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 901.8 fps (1.11 ms/frame) ----
+   0.673 ms/f       1.0 calls/f  [Frame] Present
+   0.335 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.006 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 876.9 fps (1.14 ms/frame) ----
+   0.700 ms/f       1.0 calls/f  [Frame] Present
+   0.341 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.006 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 874.0 fps (1.14 ms/frame) ----
+   0.693 ms/f       1.0 calls/f  [Frame] Present
+   0.334 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 885.1 fps (1.13 ms/frame) ----
+   0.649 ms/f       1.0 calls/f  [Frame] Present
+   0.334 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 580.7 fps (1.72 ms/frame) ----
+   1.335 ms/f       1.0 calls/f  [Frame] Present
+   0.312 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 510.5 fps (1.96 ms/frame) ----
+   1.191 ms/f       1.0 calls/f  [Frame] Present
+   0.315 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.012 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 917.7 fps (1.09 ms/frame) ----
+   0.620 ms/f       1.0 calls/f  [Frame] Present
+   0.324 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 108.4 fps (9.22 ms/frame) ----
+   7.683 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.620 ms/f       1.0 calls/f  [Frame] Present
+   0.331 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.002 ms/f      10.0 calls/f  class Button
+   0.002 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       6.0 calls/f  class KdColorTween
+   0.001 ms/f      58.0 calls/f  class KdTransformComponent
+   0.001 ms/f       6.0 calls/f  class KdTransformTween
+   0.000 ms/f      16.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class MapSelect
+   0.000 ms/f      12.0 calls/f  class KdTextComponent
+   0.000 ms/f       2.0 calls/f  class GameScene
+   0.000 ms/f       2.0 calls/f  class Title
+   0.000 ms/f       6.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSoundComponent
+   0.000 ms/f       0.0 calls/f  class KdBreakableComponent
+---- 478.5 fps (2.09 ms/frame) ----
+   1.443 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.169 ms/f     612.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.380 ms/f       1.0 calls/f  [Frame] Present
+   0.168 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.026 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.001 ms/f       0.0 calls/f  class KdVoxelizerComponent
+   0.001 ms/f       2.0 calls/f  class Load
+   0.001 ms/f       2.0 calls/f  class KdTransformTween
+   0.000 ms/f       1.0 calls/f  class KdColorTween
+   0.000 ms/f       2.0 calls/f  class Comment
+   0.000 ms/f      10.0 calls/f  class KdTransformComponent
+   0.000 ms/f       1.0 calls/f  class Pouse
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       3.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdTextComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 564.0 fps (1.77 ms/frame) ----
+   1.407 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.138 ms/f     612.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.145 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.113 ms/f       1.0 calls/f  [Frame] Present
+   0.022 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.001 ms/f       2.0 calls/f  class Load
+   0.001 ms/f       2.0 calls/f  class KdTransformTween
+   0.000 ms/f       1.0 calls/f  class KdColorTween
+   0.000 ms/f       2.0 calls/f  class Comment
+   0.000 ms/f      10.0 calls/f  class KdTransformComponent
+   0.000 ms/f       1.0 calls/f  class Pouse
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       3.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.0 calls/f  class KdTextComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+---- 432.9 fps (2.31 ms/frame) ----
+   1.552 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.261 ms/f     612.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.396 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.152 ms/f       1.0 calls/f  [Frame] Present
+   0.031 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.005 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       2.0 calls/f  class Load
+   0.001 ms/f       2.0 calls/f  class KdTransformTween
+   0.001 ms/f       1.0 calls/f  class KdColorTween
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       1.0 calls/f  class Pouse
+   0.000 ms/f       6.6 calls/f  class KdTransformComponent
+   0.000 ms/f       2.0 calls/f  class KdCameraComponent
+   0.000 ms/f       0.6 calls/f  class Comment
+   0.000 ms/f       2.0 calls/f  class KdEffectComponent
+   0.000 ms/f       2.3 calls/f  class KdSpriteImage
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)
+   0.000 ms/f       0.6 calls/f  class KdTextComponent
+---- 694.3 fps (1.44 ms/frame) ----
+   0.665 ms/f       0.7 calls/f  [Frame] Rendering (描画全体)
+   0.503 ms/f     454.3 calls/f  Renderer.Draw (ModelRenderer)
+   0.289 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.168 ms/f       1.0 calls/f  [Frame] Present
+   0.101 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.040 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.021 ms/f       1.4 calls/f  class KdBreakableComponent
+   0.020 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+   0.019 ms/f       1.1 calls/f  class MouseController
+   0.016 ms/f       1.1 calls/f  class Player
+   0.013 ms/f       1.1 calls/f  class GameScene
+   0.012 ms/f     114.1 calls/f  class KdColliderComponent
+   0.003 ms/f     140.9 calls/f  class KdTransformComponent
+   0.002 ms/f     114.1 calls/f  class KdModelRendererComponent
+   0.002 ms/f       1.1 calls/f  class Time
+   0.001 ms/f       1.6 calls/f  class KdVoxelizerComponent
+   0.001 ms/f       0.3 calls/f  class UFORing
+   0.001 ms/f       1.1 calls/f  class KdAnimationComponent
+   0.001 ms/f       1.1 calls/f  class Score
+   0.001 ms/f       1.1 calls/f  class PlayerCamera
+---- 667.3 fps (1.50 ms/frame) ----
+   0.643 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.460 ms/f     633.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.303 ms/f       1.0 calls/f  [Frame] Present
+   0.248 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.151 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.047 ms/f       2.0 calls/f  class Player
+   0.046 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.028 ms/f       2.0 calls/f  class MouseController
+   0.023 ms/f       7.2 calls/f  class UFORing
+   0.020 ms/f     211.4 calls/f  class KdColliderComponent
+   0.005 ms/f       2.9 calls/f  class KdAnimationComponent
+   0.005 ms/f       2.0 calls/f  class RandSuckObj
+   0.005 ms/f     257.4 calls/f  class KdTransformComponent
+   0.004 ms/f     211.4 calls/f  class KdModelRendererComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       2.0 calls/f  class PlayerCamera
+   0.001 ms/f       0.9 calls/f  class KdExplodePieceComponent
+   0.001 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.001 ms/f       2.0 calls/f  class ObjNum
+---- 697.7 fps (1.43 ms/frame) ----
+   0.606 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.436 ms/f     633.9 calls/f  Renderer.Draw (ModelRenderer)
+   0.391 ms/f       1.0 calls/f  [Frame] Present
+   0.208 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.098 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.044 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.025 ms/f       2.0 calls/f  class MouseController
+   0.022 ms/f       7.3 calls/f  class UFORing
+   0.018 ms/f     211.5 calls/f  class KdColliderComponent
+   0.005 ms/f       2.0 calls/f  class Player
+   0.005 ms/f       4.0 calls/f  class KdAnimationComponent
+   0.005 ms/f       2.0 calls/f  class RandSuckObj
+   0.004 ms/f     257.5 calls/f  class KdTransformComponent
+   0.004 ms/f     211.5 calls/f  class KdModelRendererComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class KdExplodePieceComponent
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       2.0 calls/f  class PlayerCamera
+   0.001 ms/f       2.0 calls/f  class KdVoxelAttractComponent
+   0.001 ms/f       2.0 calls/f  class KdBreakableComponent
+---- 689.7 fps (1.45 ms/frame) ----
+   0.684 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.502 ms/f     612.9 calls/f  Renderer.Draw (ModelRenderer)
+   0.269 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.231 ms/f       1.0 calls/f  [Frame] Present
+   0.112 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.034 ms/f       2.0 calls/f  class MouseController
+   0.027 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.020 ms/f     204.4 calls/f  class KdColliderComponent
+   0.006 ms/f       2.0 calls/f  class Player
+   0.006 ms/f       4.0 calls/f  class KdAnimationComponent
+   0.005 ms/f       2.0 calls/f  class RandSuckObj
+   0.005 ms/f     250.5 calls/f  class KdTransformComponent
+   0.004 ms/f     204.4 calls/f  class KdModelRendererComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class KdExplodePieceComponent
+   0.001 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       0.3 calls/f  class UFORing
+   0.001 ms/f       2.0 calls/f  class PlayerCamera
+   0.001 ms/f       2.0 calls/f  class KdVoxelAttractComponent
+   0.001 ms/f       2.0 calls/f  class KdBreakableComponent
+---- 120.9 fps (8.27 ms/frame) ----
+   3.592 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   2.836 ms/f       2.0 calls/f  class Laser
+   2.478 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.140 ms/f    2094.3 calls/f  Renderer.Draw (ModelRenderer)
+   1.098 ms/f       2.0 calls/f  class KdBreakableComponent
+   1.092 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.922 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.636 ms/f       0.1 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.463 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.230 ms/f       1.0 calls/f  [Frame] Present
+   0.176 ms/f     413.0 calls/f  class KdExplodePieceComponent
+   0.171 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+   0.130 ms/f       2.0 calls/f  class Player
+   0.060 ms/f     617.2 calls/f  class KdColliderComponent
+   0.033 ms/f     416.4 calls/f  class KdAnimationComponent
+   0.028 ms/f       2.0 calls/f  class RandSuckObj
+   0.027 ms/f       2.0 calls/f  class MouseController
+   0.013 ms/f     745.1 calls/f  class KdTransformComponent
+   0.012 ms/f     698.9 calls/f  class KdModelRendererComponent
+   0.012 ms/f      79.8 calls/f  class KdVoxelDebrisComponent
+---- 107.9 fps (9.26 ms/frame) ----
+   3.562 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   3.286 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.910 ms/f       2.0 calls/f  class Laser
+   2.775 ms/f    4352.2 calls/f  Renderer.Draw (ModelRenderer)
+   1.343 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.606 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.506 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.499 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.466 ms/f    1087.6 calls/f  class KdExplodePieceComponent
+   0.351 ms/f       0.1 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.243 ms/f       1.0 calls/f  [Frame] Present
+   0.096 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+   0.096 ms/f       2.0 calls/f  class ObjNum
+   0.085 ms/f    1294.5 calls/f  class KdColliderComponent
+   0.076 ms/f    1091.6 calls/f  class KdAnimationComponent
+   0.064 ms/f       2.0 calls/f  class MouseController
+   0.025 ms/f    1501.5 calls/f  class KdTransformComponent
+   0.025 ms/f    1455.3 calls/f  class KdModelRendererComponent
+   0.022 ms/f       2.0 calls/f  class RandSuckObj
+   0.020 ms/f     158.8 calls/f  class KdVoxelDebrisComponent
+---- 199.7 fps (5.01 ms/frame) ----
+   2.701 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.246 ms/f    4893.5 calls/f  Renderer.Draw (ModelRenderer)
+   1.025 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.578 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.548 ms/f    1337.3 calls/f  class KdExplodePieceComponent
+   0.379 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.198 ms/f       1.0 calls/f  [Frame] Present
+   0.161 ms/f       2.0 calls/f  class Player
+   0.120 ms/f       0.3 calls/f  class Laser
+   0.091 ms/f    1546.5 calls/f  class KdColliderComponent
+   0.075 ms/f    1339.6 calls/f  class KdAnimationComponent
+   0.052 ms/f       4.4 calls/f  class UFORing
+   0.028 ms/f    1681.3 calls/f  class KdTransformComponent
+   0.028 ms/f    1635.2 calls/f  class KdModelRendererComponent
+   0.027 ms/f       2.0 calls/f  class MouseController
+   0.011 ms/f      88.4 calls/f  class KdVoxelDebrisComponent
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.007 ms/f       2.0 calls/f  class Fighteraircraft
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 203.3 fps (4.92 ms/frame) ----
+   2.507 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.067 ms/f    4677.7 calls/f  Renderer.Draw (ModelRenderer)
+   0.978 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.573 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.542 ms/f    1337.4 calls/f  class KdExplodePieceComponent
+   0.370 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.205 ms/f       1.0 calls/f  [Frame] Present
+   0.157 ms/f       2.0 calls/f  class Player
+   0.132 ms/f      13.1 calls/f  class UFORing
+   0.086 ms/f    1554.9 calls/f  class KdColliderComponent
+   0.075 ms/f    1339.4 calls/f  class KdAnimationComponent
+   0.041 ms/f       2.0 calls/f  class MouseController
+   0.027 ms/f    1609.1 calls/f  class KdTransformComponent
+   0.026 ms/f    1563.0 calls/f  class KdModelRendererComponent
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.006 ms/f       2.0 calls/f  class Fighteraircraft
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       8.1 calls/f  class KdVoxelDebrisComponent
+   0.001 ms/f       2.0 calls/f  class PlayerCamera
+---- 195.2 fps (5.12 ms/frame) ----
+   2.651 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.198 ms/f    4666.3 calls/f  Renderer.Draw (ModelRenderer)
+   1.031 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.586 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.555 ms/f    1339.4 calls/f  class KdExplodePieceComponent
+   0.408 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.216 ms/f       1.0 calls/f  [Frame] Present
+   0.136 ms/f      13.5 calls/f  class UFORing
+   0.090 ms/f    1557.4 calls/f  class KdColliderComponent
+   0.077 ms/f    1341.4 calls/f  class KdAnimationComponent
+   0.069 ms/f       2.0 calls/f  class Player
+   0.064 ms/f       2.0 calls/f  class ObjNum
+   0.049 ms/f       2.0 calls/f  class Fighteraircraft
+   0.039 ms/f       2.0 calls/f  class MouseController
+   0.028 ms/f    1605.5 calls/f  class KdTransformComponent
+   0.026 ms/f    1559.4 calls/f  class KdModelRendererComponent
+   0.014 ms/f       2.0 calls/f  class Tank
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.004 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 217.7 fps (4.59 ms/frame) ----
+   2.504 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.093 ms/f    4652.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.912 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.542 ms/f    1339.0 calls/f  class KdExplodePieceComponent
+   0.521 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.281 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.187 ms/f       1.0 calls/f  [Frame] Present
+   0.141 ms/f       2.0 calls/f  class Player
+   0.089 ms/f       8.9 calls/f  class UFORing
+   0.081 ms/f    1552.4 calls/f  class KdColliderComponent
+   0.066 ms/f    1341.0 calls/f  class KdAnimationComponent
+   0.042 ms/f       2.0 calls/f  class MouseController
+   0.028 ms/f    1600.5 calls/f  class KdTransformComponent
+   0.027 ms/f    1554.4 calls/f  class KdModelRendererComponent
+   0.008 ms/f       2.0 calls/f  class Tank
+   0.006 ms/f       2.0 calls/f  class RandSuckObj
+   0.004 ms/f       2.0 calls/f  class Fighteraircraft
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f      10.6 calls/f  class KdVoxelAttractComponent
+   0.002 ms/f       2.0 calls/f  class Score
+---- 216.2 fps (4.62 ms/frame) ----
+   2.549 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.135 ms/f    4665.5 calls/f  Renderer.Draw (ModelRenderer)
+   0.912 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.565 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.548 ms/f    1339.1 calls/f  class KdExplodePieceComponent
+   0.283 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.181 ms/f       1.0 calls/f  [Frame] Present
+   0.142 ms/f       2.0 calls/f  class Player
+   0.128 ms/f      13.2 calls/f  class UFORing
+   0.083 ms/f    1556.7 calls/f  class KdColliderComponent
+   0.068 ms/f    1341.1 calls/f  class KdAnimationComponent
+   0.028 ms/f       2.0 calls/f  class MouseController
+   0.028 ms/f    1604.8 calls/f  class KdTransformComponent
+   0.028 ms/f    1558.7 calls/f  class KdModelRendererComponent
+   0.008 ms/f       2.0 calls/f  class Tank
+   0.006 ms/f       2.0 calls/f  class RandSuckObj
+   0.004 ms/f       2.0 calls/f  class Fighteraircraft
+   0.003 ms/f      15.7 calls/f  class KdVoxelAttractComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 192.4 fps (5.20 ms/frame) ----
+   2.789 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.337 ms/f    4656.1 calls/f  Renderer.Draw (ModelRenderer)
+   1.011 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.605 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.566 ms/f    1334.2 calls/f  class KdExplodePieceComponent
+   0.413 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.212 ms/f       1.0 calls/f  [Frame] Present
+   0.133 ms/f      13.6 calls/f  class UFORing
+   0.088 ms/f    1554.0 calls/f  class KdColliderComponent
+   0.080 ms/f    1336.3 calls/f  class KdAnimationComponent
+   0.079 ms/f       2.0 calls/f  class Player
+   0.038 ms/f       2.0 calls/f  class MouseController
+   0.035 ms/f       4.0 calls/f  class Tank
+   0.033 ms/f       2.0 calls/f  class ObjNum
+   0.028 ms/f    1602.2 calls/f  class KdTransformComponent
+   0.027 ms/f    1556.1 calls/f  class KdModelRendererComponent
+   0.008 ms/f       2.0 calls/f  class RandSuckObj
+   0.006 ms/f       2.0 calls/f  class Fighteraircraft
+   0.005 ms/f      28.6 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       2.0 calls/f  class Time
+---- 195.9 fps (5.10 ms/frame) ----
+   2.631 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.225 ms/f    4472.0 calls/f  Renderer.Draw (ModelRenderer)
+   1.367 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.531 ms/f    1278.7 calls/f  class KdExplodePieceComponent
+   0.515 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.488 ms/f       2.0 calls/f  class Misairu
+   0.309 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.173 ms/f       1.0 calls/f  [Frame] Present
+   0.119 ms/f       2.0 calls/f  class Player
+   0.082 ms/f       8.8 calls/f  class UFORing
+   0.078 ms/f    1492.1 calls/f  class KdColliderComponent
+   0.068 ms/f    1280.9 calls/f  class KdAnimationComponent
+   0.028 ms/f    1540.3 calls/f  class KdTransformComponent
+   0.026 ms/f    1494.1 calls/f  class KdModelRendererComponent
+   0.024 ms/f       2.0 calls/f  class MouseController
+   0.016 ms/f       4.0 calls/f  class Tank
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.006 ms/f      37.0 calls/f  class KdVoxelAttractComponent
+   0.005 ms/f       2.0 calls/f  class Fighteraircraft
+   0.003 ms/f       2.0 calls/f  class Time
+---- 221.0 fps (4.52 ms/frame) ----
+   2.452 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.051 ms/f    4075.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.895 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.497 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.473 ms/f    1144.0 calls/f  class KdExplodePieceComponent
+   0.359 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.191 ms/f       1.0 calls/f  [Frame] Present
+   0.146 ms/f       2.0 calls/f  class Player
+   0.104 ms/f      12.8 calls/f  class UFORing
+   0.073 ms/f    1361.6 calls/f  class KdColliderComponent
+   0.068 ms/f    1148.2 calls/f  class KdAnimationComponent
+   0.031 ms/f       2.0 calls/f  class MouseController
+   0.030 ms/f       4.0 calls/f  class Tank
+   0.024 ms/f    1407.7 calls/f  class KdTransformComponent
+   0.023 ms/f    1361.6 calls/f  class KdModelRendererComponent
+   0.007 ms/f      46.8 calls/f  class KdVoxelAttractComponent
+   0.006 ms/f       2.0 calls/f  class RandSuckObj
+   0.005 ms/f       2.0 calls/f  class Fighteraircraft
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       1.8 calls/f  class Bom
+---- 219.9 fps (4.55 ms/frame) ----
+   2.330 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.933 ms/f    3552.2 calls/f  Renderer.Draw (ModelRenderer)
+   0.874 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.465 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.420 ms/f     967.9 calls/f  class KdExplodePieceComponent
+   0.416 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.182 ms/f       1.0 calls/f  [Frame] Present
+   0.124 ms/f       2.0 calls/f  class Player
+   0.106 ms/f      14.1 calls/f  class UFORing
+   0.067 ms/f    1187.0 calls/f  class KdColliderComponent
+   0.064 ms/f     970.4 calls/f  class KdAnimationComponent
+   0.042 ms/f       4.0 calls/f  class Tank
+   0.036 ms/f       2.0 calls/f  class MouseController
+   0.027 ms/f       2.0 calls/f  class ObjNum
+   0.022 ms/f    1233.1 calls/f  class KdTransformComponent
+   0.022 ms/f    1187.0 calls/f  class KdModelRendererComponent
+   0.009 ms/f      50.1 calls/f  class KdVoxelAttractComponent
+   0.008 ms/f       4.0 calls/f  class Fighteraircraft
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.003 ms/f       2.0 calls/f  class Time
+---- 235.0 fps (4.26 ms/frame) ----
+   2.448 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.088 ms/f    2930.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.718 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.384 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.372 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.329 ms/f     763.2 calls/f  class KdExplodePieceComponent
+   0.178 ms/f       1.0 calls/f  [Frame] Present
+   0.124 ms/f       2.0 calls/f  class Player
+   0.082 ms/f      12.5 calls/f  class UFORing
+   0.058 ms/f     979.1 calls/f  class KdColliderComponent
+   0.055 ms/f     765.6 calls/f  class KdAnimationComponent
+   0.037 ms/f       2.0 calls/f  class MouseController
+   0.019 ms/f    1025.2 calls/f  class KdTransformComponent
+   0.018 ms/f       4.0 calls/f  class Tank
+   0.018 ms/f     979.1 calls/f  class KdModelRendererComponent
+   0.009 ms/f      52.9 calls/f  class KdVoxelAttractComponent
+   0.008 ms/f       4.0 calls/f  class Fighteraircraft
+   0.007 ms/f       2.0 calls/f  class RandSuckObj
+   0.003 ms/f       2.0 calls/f  class Score
+   0.003 ms/f       2.0 calls/f  class Time
+---- 292.0 fps (3.43 ms/frame) ----
+   1.705 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.404 ms/f    2441.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.653 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.343 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.285 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.241 ms/f     603.4 calls/f  class KdExplodePieceComponent
+   0.178 ms/f       1.0 calls/f  [Frame] Present
+   0.156 ms/f       2.0 calls/f  class MouseController
+   0.071 ms/f       2.0 calls/f  class Player
+   0.061 ms/f      11.1 calls/f  class UFORing
+   0.047 ms/f     815.2 calls/f  class KdColliderComponent
+   0.044 ms/f     605.7 calls/f  class KdAnimationComponent
+   0.015 ms/f       4.0 calls/f  class Tank
+   0.015 ms/f     861.3 calls/f  class KdTransformComponent
+   0.014 ms/f     815.2 calls/f  class KdModelRendererComponent
+   0.010 ms/f      64.0 calls/f  class KdVoxelAttractComponent
+   0.007 ms/f       4.0 calls/f  class Fighteraircraft
+   0.004 ms/f       2.0 calls/f  class RandSuckObj
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 398.1 fps (2.51 ms/frame) ----
+   1.499 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.244 ms/f    1936.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.380 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.193 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.189 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.173 ms/f     437.3 calls/f  class KdExplodePieceComponent
+   0.127 ms/f       1.0 calls/f  [Frame] Present
+   0.037 ms/f       6.0 calls/f  class Fighteraircraft
+   0.036 ms/f     644.3 calls/f  class KdColliderComponent
+   0.028 ms/f     439.5 calls/f  class KdAnimationComponent
+   0.023 ms/f       4.6 calls/f  class UFORing
+   0.021 ms/f       2.0 calls/f  class MouseController
+   0.019 ms/f       4.0 calls/f  class Tank
+   0.015 ms/f       2.0 calls/f  class ObjNum
+   0.013 ms/f     692.5 calls/f  class KdTransformComponent
+   0.012 ms/f     646.4 calls/f  class KdModelRendererComponent
+   0.010 ms/f      64.1 calls/f  class KdVoxelAttractComponent
+   0.004 ms/f       2.0 calls/f  class Player
+   0.004 ms/f       2.0 calls/f  class RandSuckObj
+   0.002 ms/f       2.0 calls/f  class Time
+---- 204.0 fps (4.90 ms/frame) ----
+   1.974 ms/f       1.9 calls/f  class Laser
+   1.831 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   1.484 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.208 ms/f    1387.8 calls/f  Renderer.Draw (ModelRenderer)
+   0.657 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.418 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.232 ms/f       1.0 calls/f  [Frame] Present
+   0.106 ms/f     248.0 calls/f  class KdExplodePieceComponent
+   0.039 ms/f       2.0 calls/f  class Player
+   0.035 ms/f     452.6 calls/f  class KdColliderComponent
+   0.033 ms/f       4.0 calls/f  class Tank
+   0.031 ms/f       2.0 calls/f  class MouseController
+   0.027 ms/f     252.1 calls/f  class KdAnimationComponent
+   0.023 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.013 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.010 ms/f       6.0 calls/f  class Fighteraircraft
+   0.009 ms/f     510.1 calls/f  class KdTransformComponent
+   0.009 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+   0.008 ms/f     464.0 calls/f  class KdModelRendererComponent
+   0.008 ms/f       2.0 calls/f  class RandSuckObj
+---- 161.9 fps (6.18 ms/frame) ----
+   2.519 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   2.323 ms/f       2.0 calls/f  class Laser
+   1.799 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.481 ms/f    1702.9 calls/f  Renderer.Draw (ModelRenderer)
+   0.642 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.442 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.281 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.247 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.212 ms/f       1.0 calls/f  [Frame] Present
+   0.141 ms/f     312.0 calls/f  class KdExplodePieceComponent
+   0.068 ms/f       0.0 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.043 ms/f     517.0 calls/f  class KdColliderComponent
+   0.040 ms/f       2.0 calls/f  class MouseController
+   0.034 ms/f     316.4 calls/f  class KdAnimationComponent
+   0.032 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+   0.020 ms/f       4.0 calls/f  class Tank
+   0.012 ms/f     614.9 calls/f  class KdTransformComponent
+   0.011 ms/f       6.0 calls/f  class Fighteraircraft
+   0.011 ms/f     568.8 calls/f  class KdModelRendererComponent
+   0.009 ms/f       2.0 calls/f  class RandSuckObj
+---- 298.0 fps (3.36 ms/frame) ----
+   1.740 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.451 ms/f    1956.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.581 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.356 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.301 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.171 ms/f     393.1 calls/f  class KdExplodePieceComponent
+   0.169 ms/f       1.0 calls/f  [Frame] Present
+   0.161 ms/f       0.2 calls/f  class Laser
+   0.115 ms/f       2.0 calls/f  class Player
+   0.046 ms/f     602.2 calls/f  class KdColliderComponent
+   0.043 ms/f       6.0 calls/f  class Tank
+   0.031 ms/f     395.3 calls/f  class KdAnimationComponent
+   0.030 ms/f       6.0 calls/f  class Fighteraircraft
+   0.030 ms/f       4.5 calls/f  class UFORing
+   0.026 ms/f       2.0 calls/f  class MouseController
+   0.024 ms/f       2.0 calls/f  class ObjNum
+   0.024 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.021 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.013 ms/f     699.4 calls/f  class KdTransformComponent
+   0.012 ms/f     653.3 calls/f  class KdModelRendererComponent
+---- 367.9 fps (2.72 ms/frame) ----
+   1.528 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.256 ms/f    1846.7 calls/f  Renderer.Draw (ModelRenderer)
+   0.447 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.237 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.211 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.167 ms/f     389.4 calls/f  class KdExplodePieceComponent
+   0.147 ms/f       1.0 calls/f  [Frame] Present
+   0.088 ms/f       2.0 calls/f  class Player
+   0.079 ms/f      13.3 calls/f  class UFORing
+   0.044 ms/f     606.1 calls/f  class KdColliderComponent
+   0.044 ms/f       6.0 calls/f  class Tank
+   0.027 ms/f     391.4 calls/f  class KdAnimationComponent
+   0.026 ms/f       2.0 calls/f  class MouseController
+   0.013 ms/f     662.5 calls/f  class KdTransformComponent
+   0.011 ms/f     616.4 calls/f  class KdModelRendererComponent
+   0.006 ms/f       6.0 calls/f  class Fighteraircraft
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       6.0 calls/f  class Misairu
+   0.002 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       4.1 calls/f  class KdVoxelAttractComponent
+---- 298.6 fps (3.35 ms/frame) ----
+   1.595 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.296 ms/f    1834.7 calls/f  Renderer.Draw (ModelRenderer)
+   0.530 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.373 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.251 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.189 ms/f       1.0 calls/f  [Frame] Present
+   0.172 ms/f     390.7 calls/f  class KdExplodePieceComponent
+   0.082 ms/f      13.6 calls/f  class UFORing
+   0.050 ms/f       2.0 calls/f  class MouseController
+   0.049 ms/f       2.0 calls/f  class Player
+   0.049 ms/f     608.8 calls/f  class KdColliderComponent
+   0.047 ms/f       6.0 calls/f  class Tank
+   0.044 ms/f       3.8 calls/f  class Misairu
+   0.036 ms/f     394.9 calls/f  class KdAnimationComponent
+   0.012 ms/f     658.6 calls/f  class KdTransformComponent
+   0.011 ms/f     612.6 calls/f  class KdModelRendererComponent
+   0.007 ms/f       6.0 calls/f  class Fighteraircraft
+   0.003 ms/f      15.4 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       2.2 calls/f  class Bom
+   0.003 ms/f       2.0 calls/f  class Time
+---- 349.2 fps (2.86 ms/frame) ----
+   1.631 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.354 ms/f    1819.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.437 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.221 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.212 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.169 ms/f     390.6 calls/f  class KdExplodePieceComponent
+   0.147 ms/f       1.0 calls/f  [Frame] Present
+   0.078 ms/f       2.0 calls/f  class Player
+   0.054 ms/f       8.8 calls/f  class UFORing
+   0.044 ms/f     605.4 calls/f  class KdColliderComponent
+   0.029 ms/f     394.3 calls/f  class KdAnimationComponent
+   0.026 ms/f       2.0 calls/f  class MouseController
+   0.019 ms/f       6.0 calls/f  class Tank
+   0.018 ms/f       2.0 calls/f  class ObjNum
+   0.013 ms/f     653.4 calls/f  class KdTransformComponent
+   0.011 ms/f     607.4 calls/f  class KdModelRendererComponent
+   0.007 ms/f       7.9 calls/f  class Fighteraircraft
+   0.004 ms/f      25.2 calls/f  class KdVoxelAttractComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       1.8 calls/f  class Bom
+---- 326.1 fps (3.07 ms/frame) ----
+   1.625 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.341 ms/f    1827.9 calls/f  Renderer.Draw (ModelRenderer)
+   0.522 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.290 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.237 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.185 ms/f       1.0 calls/f  [Frame] Present
+   0.168 ms/f     390.6 calls/f  class KdExplodePieceComponent
+   0.106 ms/f       2.0 calls/f  class Player
+   0.075 ms/f      13.0 calls/f  class UFORing
+   0.068 ms/f       6.0 calls/f  class Tank
+   0.045 ms/f     607.9 calls/f  class KdColliderComponent
+   0.032 ms/f     392.6 calls/f  class KdAnimationComponent
+   0.029 ms/f       2.0 calls/f  class MouseController
+   0.012 ms/f     656.3 calls/f  class KdTransformComponent
+   0.011 ms/f     610.2 calls/f  class KdModelRendererComponent
+   0.008 ms/f       8.0 calls/f  class Fighteraircraft
+   0.006 ms/f      36.7 calls/f  class KdVoxelAttractComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+   0.001 ms/f       2.3 calls/f  class Misairu
+---- 333.7 fps (3.00 ms/frame) ----
+   1.696 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.415 ms/f    1834.9 calls/f  Renderer.Draw (ModelRenderer)
+   0.448 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.240 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.234 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.170 ms/f     390.6 calls/f  class KdExplodePieceComponent
+   0.158 ms/f       1.0 calls/f  [Frame] Present
+   0.077 ms/f      13.6 calls/f  class UFORing
+   0.067 ms/f       2.0 calls/f  class Player
+   0.043 ms/f     610.5 calls/f  class KdColliderComponent
+   0.030 ms/f       2.0 calls/f  class MouseController
+   0.030 ms/f     394.5 calls/f  class KdAnimationComponent
+   0.023 ms/f       2.1 calls/f  class Misairu
+   0.021 ms/f       6.0 calls/f  class Tank
+   0.012 ms/f     658.6 calls/f  class KdTransformComponent
+   0.012 ms/f     612.5 calls/f  class KdModelRendererComponent
+   0.007 ms/f       8.0 calls/f  class Fighteraircraft
+   0.007 ms/f      45.8 calls/f  class KdVoxelAttractComponent
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       1.9 calls/f  class Bom
+---- 299.5 fps (3.34 ms/frame) ----
+   1.899 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.598 ms/f    1809.8 calls/f  Renderer.Draw (ModelRenderer)
+   0.537 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.306 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.220 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.173 ms/f     385.1 calls/f  class KdExplodePieceComponent
+   0.171 ms/f       1.0 calls/f  [Frame] Present
+   0.096 ms/f       2.0 calls/f  class Player
+   0.052 ms/f       8.9 calls/f  class UFORing
+   0.044 ms/f     600.3 calls/f  class KdColliderComponent
+   0.037 ms/f       7.9 calls/f  class Tank
+   0.033 ms/f     387.2 calls/f  class KdAnimationComponent
+   0.032 ms/f       8.0 calls/f  class Fighteraircraft
+   0.028 ms/f       2.0 calls/f  class MouseController
+   0.023 ms/f       2.0 calls/f  class ObjNum
+   0.013 ms/f     650.3 calls/f  class KdTransformComponent
+   0.012 ms/f     604.2 calls/f  class KdModelRendererComponent
+   0.009 ms/f      55.7 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 302.1 fps (3.31 ms/frame) ----
+   1.818 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.526 ms/f    1749.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.594 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.291 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.226 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.178 ms/f       1.0 calls/f  [Frame] Present
+   0.156 ms/f     358.1 calls/f  class KdExplodePieceComponent
+   0.116 ms/f       2.0 calls/f  class Player
+   0.069 ms/f      12.9 calls/f  class UFORing
+   0.068 ms/f       8.0 calls/f  class Tank
+   0.053 ms/f       8.0 calls/f  class Fighteraircraft
+   0.042 ms/f     577.7 calls/f  class KdColliderComponent
+   0.032 ms/f       2.0 calls/f  class MouseController
+   0.031 ms/f     360.5 calls/f  class KdAnimationComponent
+   0.023 ms/f       6.2 calls/f  class Misairu
+   0.012 ms/f     630.0 calls/f  class KdTransformComponent
+   0.011 ms/f     584.0 calls/f  class KdModelRendererComponent
+   0.010 ms/f      65.3 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 349.3 fps (2.86 ms/frame) ----
+   1.723 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.448 ms/f    1675.8 calls/f  Renderer.Draw (ModelRenderer)
+   0.405 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.215 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.211 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.149 ms/f       1.0 calls/f  [Frame] Present
+   0.143 ms/f     331.9 calls/f  class KdExplodePieceComponent
+   0.068 ms/f      13.7 calls/f  class UFORing
+   0.060 ms/f       2.0 calls/f  class Player
+   0.041 ms/f       8.0 calls/f  class Tank
+   0.038 ms/f     551.4 calls/f  class KdColliderComponent
+   0.026 ms/f     335.6 calls/f  class KdAnimationComponent
+   0.022 ms/f       2.0 calls/f  class MouseController
+   0.012 ms/f      78.3 calls/f  class KdVoxelAttractComponent
+   0.012 ms/f       6.9 calls/f  class Fighteraircraft
+   0.012 ms/f     605.5 calls/f  class KdTransformComponent
+   0.011 ms/f     559.4 calls/f  class KdModelRendererComponent
+   0.003 ms/f       2.0 calls/f  class Time
+   0.003 ms/f       8.0 calls/f  class Misairu
+   0.002 ms/f       1.6 calls/f  class Bom
+---- 311.2 fps (3.21 ms/frame) ----
+   1.763 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.466 ms/f    1541.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.495 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.364 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.191 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.175 ms/f       1.0 calls/f  [Frame] Present
+   0.130 ms/f     291.8 calls/f  class KdExplodePieceComponent
+   0.101 ms/f       2.0 calls/f  class Player
+   0.052 ms/f      10.6 calls/f  class UFORing
+   0.043 ms/f       8.0 calls/f  class Tank
+   0.038 ms/f     506.7 calls/f  class KdColliderComponent
+   0.034 ms/f       2.0 calls/f  class MouseController
+   0.029 ms/f     293.9 calls/f  class KdAnimationComponent
+   0.024 ms/f       2.0 calls/f  class ObjNum
+   0.014 ms/f      83.3 calls/f  class KdVoxelAttractComponent
+   0.011 ms/f     560.8 calls/f  class KdTransformComponent
+   0.010 ms/f     514.7 calls/f  class KdModelRendererComponent
+   0.007 ms/f       7.9 calls/f  class Fighteraircraft
+   0.003 ms/f       2.0 calls/f  class Time
+   0.003 ms/f       8.0 calls/f  class Misairu
+---- 343.1 fps (2.91 ms/frame) ----
+   1.646 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.367 ms/f    1420.3 calls/f  Renderer.Draw (ModelRenderer)
+   0.373 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.294 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.158 ms/f       1.0 calls/f  [Frame] Present
+   0.155 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.112 ms/f     253.0 calls/f  class KdExplodePieceComponent
+   0.045 ms/f       8.0 calls/f  class Tank
+   0.035 ms/f     464.2 calls/f  class KdColliderComponent
+   0.031 ms/f       6.5 calls/f  class UFORing
+   0.029 ms/f       2.0 calls/f  class MouseController
+   0.028 ms/f       8.0 calls/f  class Fighteraircraft
+   0.024 ms/f     255.4 calls/f  class KdAnimationComponent
+   0.023 ms/f       9.9 calls/f  class Misairu
+   0.014 ms/f      84.1 calls/f  class KdVoxelAttractComponent
+   0.010 ms/f     520.2 calls/f  class KdTransformComponent
+   0.009 ms/f     474.1 calls/f  class KdModelRendererComponent
+   0.005 ms/f       2.0 calls/f  class Player
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 310.5 fps (3.22 ms/frame) ----
+   2.054 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.787 ms/f    1275.4 calls/f  Renderer.Draw (ModelRenderer)
+   0.314 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.233 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.143 ms/f       1.0 calls/f  [Frame] Present
+   0.114 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.090 ms/f     209.4 calls/f  class KdExplodePieceComponent
+   0.047 ms/f       8.1 calls/f  class Misairu
+   0.033 ms/f     417.8 calls/f  class KdColliderComponent
+   0.030 ms/f       2.0 calls/f  class MouseController
+   0.023 ms/f       8.0 calls/f  class Tank
+   0.020 ms/f     215.1 calls/f  class KdAnimationComponent
+   0.014 ms/f      84.1 calls/f  class KdVoxelAttractComponent
+   0.010 ms/f     471.9 calls/f  class KdTransformComponent
+   0.009 ms/f     425.8 calls/f  class KdModelRendererComponent
+   0.006 ms/f       8.0 calls/f  class Fighteraircraft
+   0.005 ms/f       3.6 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Player
+   0.002 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       0.4 calls/f  class UFORing
+---- 171.4 fps (5.84 ms/frame) ----
+   3.158 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.813 ms/f    1923.0 calls/f  Renderer.Draw (ModelRenderer)
+   1.043 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.759 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.706 ms/f       1.9 calls/f  class Laser
+   0.376 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.302 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.282 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.189 ms/f     382.3 calls/f  class KdExplodePieceComponent
+   0.175 ms/f       1.0 calls/f  [Frame] Present
+   0.050 ms/f       9.9 calls/f  class Fighteraircraft
+   0.049 ms/f     593.1 calls/f  class KdColliderComponent
+   0.048 ms/f       0.0 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.046 ms/f       7.7 calls/f  class Misairu
+   0.044 ms/f       2.0 calls/f  class Player
+   0.039 ms/f     388.6 calls/f  class KdAnimationComponent
+   0.037 ms/f       2.0 calls/f  class ObjNum
+   0.033 ms/f       8.0 calls/f  class Tank
+   0.030 ms/f       2.0 calls/f  class MouseController
+   0.018 ms/f       0.0 calls/f  Breakable.UpdateMeshCollider
+---- 148.5 fps (6.73 ms/frame) ----
+   3.698 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   3.257 ms/f    2643.1 calls/f  Renderer.Draw (ModelRenderer)
+   1.006 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.825 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.766 ms/f       2.0 calls/f  class Laser
+   0.509 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.303 ms/f     594.8 calls/f  class KdExplodePieceComponent
+   0.205 ms/f       1.0 calls/f  [Frame] Present
+   0.063 ms/f     601.1 calls/f  class KdAnimationComponent
+   0.061 ms/f     805.8 calls/f  class KdColliderComponent
+   0.052 ms/f       8.0 calls/f  class Tank
+   0.049 ms/f       5.6 calls/f  class Misairu
+   0.045 ms/f       2.0 calls/f  class MouseController
+   0.030 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.026 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.019 ms/f     929.9 calls/f  class KdTransformComponent
+   0.018 ms/f     883.8 calls/f  class KdModelRendererComponent
+   0.013 ms/f       0.0 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.012 ms/f      70.3 calls/f  class KdVoxelDebrisComponent
+   0.010 ms/f      10.0 calls/f  class Fighteraircraft
+---- 198.2 fps (5.05 ms/frame) ----
+   3.018 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.632 ms/f    2704.3 calls/f  Renderer.Draw (ModelRenderer)
+   0.750 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.470 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.352 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.324 ms/f     664.7 calls/f  class KdExplodePieceComponent
+   0.167 ms/f       1.0 calls/f  [Frame] Present
+   0.141 ms/f       2.0 calls/f  class Player
+   0.105 ms/f       0.3 calls/f  class Laser
+   0.066 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.061 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.053 ms/f     877.2 calls/f  class KdColliderComponent
+   0.052 ms/f     668.6 calls/f  class KdAnimationComponent
+   0.046 ms/f       8.0 calls/f  class Tank
+   0.041 ms/f       2.0 calls/f  class MouseController
+   0.026 ms/f       4.1 calls/f  class UFORing
+   0.019 ms/f     949.6 calls/f  class KdTransformComponent
+   0.019 ms/f     903.5 calls/f  class KdModelRendererComponent
+   0.009 ms/f       0.0 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.008 ms/f      10.0 calls/f  class Fighteraircraft
+---- 206.2 fps (4.85 ms/frame) ----
+   2.812 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.431 ms/f    2721.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.868 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.364 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.357 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.318 ms/f     669.6 calls/f  class KdExplodePieceComponent
+   0.179 ms/f       1.0 calls/f  [Frame] Present
+   0.170 ms/f       2.0 calls/f  class Player
+   0.077 ms/f      13.0 calls/f  class UFORing
+   0.061 ms/f       8.0 calls/f  class Tank
+   0.053 ms/f     893.0 calls/f  class KdColliderComponent
+   0.053 ms/f     673.6 calls/f  class KdAnimationComponent
+   0.040 ms/f      12.0 calls/f  class Fighteraircraft
+   0.035 ms/f       4.0 calls/f  class Misairu
+   0.028 ms/f       2.0 calls/f  class ObjNum
+   0.028 ms/f       2.0 calls/f  class MouseController
+   0.019 ms/f     955.4 calls/f  class KdTransformComponent
+   0.018 ms/f     909.3 calls/f  class KdModelRendererComponent
+   0.003 ms/f       2.0 calls/f  class Bom
+   0.003 ms/f       2.0 calls/f  class Time
+---- 212.3 fps (4.71 ms/frame) ----
+   2.780 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.398 ms/f    2687.3 calls/f  Renderer.Draw (ModelRenderer)
+   0.773 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.368 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.366 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.324 ms/f     671.0 calls/f  class KdExplodePieceComponent
+   0.168 ms/f       1.0 calls/f  [Frame] Present
+   0.101 ms/f       2.0 calls/f  class Player
+   0.080 ms/f      13.8 calls/f  class UFORing
+   0.073 ms/f      12.0 calls/f  class Fighteraircraft
+   0.061 ms/f       8.0 calls/f  class Tank
+   0.053 ms/f     891.8 calls/f  class KdColliderComponent
+   0.052 ms/f     673.1 calls/f  class KdAnimationComponent
+   0.037 ms/f       2.0 calls/f  class MouseController
+   0.019 ms/f     944.0 calls/f  class KdTransformComponent
+   0.018 ms/f     897.9 calls/f  class KdModelRendererComponent
+   0.003 ms/f      16.3 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+   0.002 ms/f       6.0 calls/f  class Misairu
+---- 186.1 fps (5.37 ms/frame) ----
+   3.026 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.577 ms/f    2676.2 calls/f  Renderer.Draw (ModelRenderer)
+   0.928 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.499 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.382 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.351 ms/f     671.8 calls/f  class KdExplodePieceComponent
+   0.196 ms/f       1.0 calls/f  [Frame] Present
+   0.173 ms/f       2.0 calls/f  class Player
+   0.066 ms/f     675.8 calls/f  class KdAnimationComponent
+   0.058 ms/f     888.4 calls/f  class KdColliderComponent
+   0.058 ms/f       8.9 calls/f  class UFORing
+   0.047 ms/f       2.0 calls/f  class MouseController
+   0.046 ms/f       8.0 calls/f  class Tank
+   0.040 ms/f       6.0 calls/f  class Misairu
+   0.020 ms/f     940.5 calls/f  class KdTransformComponent
+   0.020 ms/f      11.1 calls/f  class Fighteraircraft
+   0.019 ms/f     894.4 calls/f  class KdModelRendererComponent
+   0.005 ms/f      20.1 calls/f  class KdVoxelAttractComponent
+   0.004 ms/f       2.0 calls/f  class Bom
+   0.003 ms/f       2.0 calls/f  class Time
+---- 164.5 fps (6.08 ms/frame) ----
+   3.370 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.872 ms/f    2688.8 calls/f  Renderer.Draw (ModelRenderer)
+   1.096 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.528 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.437 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.382 ms/f     672.0 calls/f  class KdExplodePieceComponent
+   0.216 ms/f       2.0 calls/f  class Player
+   0.214 ms/f       1.0 calls/f  [Frame] Present
+   0.083 ms/f      12.5 calls/f  class UFORing
+   0.072 ms/f     674.0 calls/f  class KdAnimationComponent
+   0.061 ms/f     891.0 calls/f  class KdColliderComponent
+   0.059 ms/f       2.0 calls/f  class MouseController
+   0.056 ms/f      10.0 calls/f  class Fighteraircraft
+   0.046 ms/f       2.0 calls/f  class ObjNum
+   0.042 ms/f       9.9 calls/f  class Tank
+   0.022 ms/f     945.1 calls/f  class KdTransformComponent
+   0.022 ms/f     899.0 calls/f  class KdModelRendererComponent
+   0.006 ms/f      20.1 calls/f  class KdVoxelAttractComponent
+   0.005 ms/f       7.9 calls/f  class Misairu
+   0.004 ms/f       2.0 calls/f  class Time
+---- 160.4 fps (6.23 ms/frame) ----
+   3.630 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   3.056 ms/f    2673.4 calls/f  Renderer.Draw (ModelRenderer)
+   0.911 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.581 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.477 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.415 ms/f     671.6 calls/f  class KdExplodePieceComponent
+   0.243 ms/f       1.0 calls/f  [Frame] Present
+   0.081 ms/f     673.7 calls/f  class KdAnimationComponent
+   0.075 ms/f      10.0 calls/f  class Tank
+   0.065 ms/f     885.9 calls/f  class KdColliderComponent
+   0.062 ms/f       7.6 calls/f  class UFORing
+   0.059 ms/f       2.0 calls/f  class MouseController
+   0.023 ms/f     940.0 calls/f  class KdTransformComponent
+   0.021 ms/f     893.9 calls/f  class KdModelRendererComponent
+   0.010 ms/f      10.0 calls/f  class Fighteraircraft
+   0.009 ms/f       2.0 calls/f  class Player
+   0.005 ms/f      20.1 calls/f  class KdVoxelAttractComponent
+   0.005 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       8.0 calls/f  class Misairu
+   0.004 ms/f       2.0 calls/f  class Score
+---- 138.6 fps (7.21 ms/frame) ----
+   3.898 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   3.251 ms/f    2568.2 calls/f  Renderer.Draw (ModelRenderer)
+   1.346 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.621 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.476 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.446 ms/f     644.5 calls/f  class KdExplodePieceComponent
+   0.271 ms/f       1.0 calls/f  [Frame] Present
+   0.198 ms/f       8.0 calls/f  class Misairu
+   0.139 ms/f       9.5 calls/f  class Fighteraircraft
+   0.093 ms/f     648.7 calls/f  class KdAnimationComponent
+   0.084 ms/f       2.0 calls/f  class MouseController
+   0.078 ms/f      10.0 calls/f  class Tank
+   0.064 ms/f     851.2 calls/f  class KdColliderComponent
+   0.023 ms/f     905.3 calls/f  class KdTransformComponent
+   0.023 ms/f     859.2 calls/f  class KdModelRendererComponent
+   0.012 ms/f       2.0 calls/f  class Player
+   0.007 ms/f      22.0 calls/f  class KdVoxelAttractComponent
+   0.006 ms/f       2.0 calls/f  class Score
+   0.005 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Bom
+---- 141.4 fps (7.07 ms/frame) ----
+   3.426 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.835 ms/f    2279.6 calls/f  Renderer.Draw (ModelRenderer)
+   1.369 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.910 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.631 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.582 ms/f       1.9 calls/f  class Laser
+   0.368 ms/f     544.3 calls/f  class KdExplodePieceComponent
+   0.264 ms/f       1.0 calls/f  [Frame] Present
+   0.176 ms/f      10.0 calls/f  class Tank
+   0.094 ms/f       2.0 calls/f  class MouseController
+   0.088 ms/f       2.0 calls/f  class Player
+   0.077 ms/f     550.5 calls/f  class KdAnimationComponent
+   0.072 ms/f      10.0 calls/f  class Fighteraircraft
+   0.069 ms/f       2.0 calls/f  class ObjNum
+   0.067 ms/f       7.7 calls/f  class Misairu
+   0.060 ms/f     753.1 calls/f  class KdColliderComponent
+   0.020 ms/f     808.9 calls/f  class KdTransformComponent
+   0.020 ms/f     762.7 calls/f  class KdModelRendererComponent
+   0.009 ms/f       2.1 calls/f  class Bom
+   0.006 ms/f       2.0 calls/f  class Time
+---- 135.9 fps (7.36 ms/frame) ----
+   3.869 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   3.231 ms/f    2432.2 calls/f  Renderer.Draw (ModelRenderer)
+   1.081 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.891 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.631 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.415 ms/f     581.9 calls/f  class KdExplodePieceComponent
+   0.347 ms/f       2.0 calls/f  class Laser
+   0.274 ms/f       1.0 calls/f  [Frame] Present
+   0.141 ms/f       2.0 calls/f  class KdBreakableComponent
+   0.134 ms/f       1.0 calls/f  Breakable.ProcessDebrisQueue (破片生成)
+   0.109 ms/f       2.0 calls/f  class MouseController
+   0.091 ms/f     588.1 calls/f  class KdAnimationComponent
+   0.089 ms/f      10.0 calls/f  class Tank
+   0.062 ms/f     790.9 calls/f  class KdColliderComponent
+   0.022 ms/f     859.6 calls/f  class KdTransformComponent
+   0.021 ms/f     813.4 calls/f  class KdModelRendererComponent
+   0.014 ms/f      10.0 calls/f  class Fighteraircraft
+   0.011 ms/f       0.0 calls/f  Renderer.RebuildDrawMesh (建物メッシュ再構築)
+   0.011 ms/f       2.0 calls/f  class Player
+   0.006 ms/f       1.9 calls/f  class Bom
+---- 159.9 fps (6.26 ms/frame) ----
+   3.374 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.790 ms/f    2177.8 calls/f  Renderer.Draw (ModelRenderer)
+   0.946 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.601 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.437 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.355 ms/f     508.0 calls/f  class KdExplodePieceComponent
+   0.271 ms/f       1.0 calls/f  [Frame] Present
+   0.113 ms/f      10.0 calls/f  class Tank
+   0.084 ms/f       2.0 calls/f  class MouseController
+   0.070 ms/f     512.6 calls/f  class KdAnimationComponent
+   0.059 ms/f     715.2 calls/f  class KdColliderComponent
+   0.052 ms/f       6.0 calls/f  class Misairu
+   0.044 ms/f       0.3 calls/f  class Laser
+   0.021 ms/f     774.5 calls/f  class KdTransformComponent
+   0.019 ms/f     728.3 calls/f  class KdModelRendererComponent
+   0.014 ms/f      10.0 calls/f  class Fighteraircraft
+   0.011 ms/f       2.0 calls/f  class Player
+   0.008 ms/f       2.0 calls/f  class Bom
+   0.005 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Score
+---- 217.4 fps (4.60 ms/frame) ----
+   2.332 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.901 ms/f    1852.4 calls/f  Renderer.Draw (ModelRenderer)
+   0.853 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.569 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.250 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.227 ms/f       1.0 calls/f  [Frame] Present
+   0.224 ms/f     405.0 calls/f  class KdExplodePieceComponent
+   0.136 ms/f      10.0 calls/f  class Tank
+   0.085 ms/f      10.0 calls/f  class Fighteraircraft
+   0.060 ms/f     611.8 calls/f  class KdColliderComponent
+   0.052 ms/f     409.1 calls/f  class KdAnimationComponent
+   0.051 ms/f       2.0 calls/f  class MouseController
+   0.047 ms/f       2.0 calls/f  class Player
+   0.042 ms/f       7.2 calls/f  class Misairu
+   0.015 ms/f     665.1 calls/f  class KdTransformComponent
+   0.014 ms/f     619.0 calls/f  class KdModelRendererComponent
+   0.007 ms/f       1.7 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Time
+   0.003 ms/f       2.0 calls/f  class Score
+   0.003 ms/f       0.3 calls/f  class UFORing
+---- 203.3 fps (4.92 ms/frame) ----
+   2.291 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.846 ms/f    1624.3 calls/f  Renderer.Draw (ModelRenderer)
+   1.013 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.590 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.300 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.256 ms/f       1.0 calls/f  [Frame] Present
+   0.227 ms/f       2.0 calls/f  class Player
+   0.196 ms/f     321.8 calls/f  class KdExplodePieceComponent
+   0.098 ms/f      10.0 calls/f  class Tank
+   0.097 ms/f       2.0 calls/f  class MouseController
+   0.067 ms/f       7.2 calls/f  class UFORing
+   0.065 ms/f      10.0 calls/f  class Fighteraircraft
+   0.065 ms/f     534.7 calls/f  class KdColliderComponent
+   0.048 ms/f     326.2 calls/f  class KdAnimationComponent
+   0.042 ms/f       8.1 calls/f  class Misairu
+   0.015 ms/f     588.9 calls/f  class KdTransformComponent
+   0.013 ms/f     542.8 calls/f  class KdModelRendererComponent
+   0.006 ms/f       2.2 calls/f  class Bom
+   0.005 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Score
+---- 261.1 fps (3.83 ms/frame) ----
+   1.787 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.413 ms/f    1391.3 calls/f  Renderer.Draw (ModelRenderer)
+   0.669 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.549 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.250 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.220 ms/f       1.0 calls/f  [Frame] Present
+   0.145 ms/f       2.0 calls/f  class Player
+   0.135 ms/f     239.0 calls/f  class KdExplodePieceComponent
+   0.100 ms/f      14.3 calls/f  class UFORing
+   0.061 ms/f       2.0 calls/f  class MouseController
+   0.060 ms/f      10.0 calls/f  class Tank
+   0.056 ms/f     454.7 calls/f  class KdColliderComponent
+   0.037 ms/f      10.0 calls/f  class Misairu
+   0.034 ms/f     241.3 calls/f  class KdAnimationComponent
+   0.012 ms/f     510.8 calls/f  class KdTransformComponent
+   0.011 ms/f     464.7 calls/f  class KdModelRendererComponent
+   0.011 ms/f       8.8 calls/f  class Fighteraircraft
+   0.004 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Score
+   0.002 ms/f       2.0 calls/f  class PlayerCamera
+---- 234.4 fps (4.27 ms/frame) ----
+   1.904 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.523 ms/f    1179.2 calls/f  Renderer.Draw (ModelRenderer)
+   0.758 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.589 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.231 ms/f       1.0 calls/f  [Frame] Present
+   0.219 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.174 ms/f       2.0 calls/f  class Player
+   0.102 ms/f     169.0 calls/f  class KdExplodePieceComponent
+   0.088 ms/f      12.6 calls/f  class UFORing
+   0.067 ms/f      10.0 calls/f  class Tank
+   0.058 ms/f       2.0 calls/f  class MouseController
+   0.055 ms/f     386.9 calls/f  class KdColliderComponent
+   0.046 ms/f       9.9 calls/f  class Fighteraircraft
+   0.042 ms/f       7.0 calls/f  class Misairu
+   0.039 ms/f       2.0 calls/f  class ObjNum
+   0.032 ms/f     174.0 calls/f  class KdAnimationComponent
+   0.011 ms/f     440.0 calls/f  class KdTransformComponent
+   0.009 ms/f     393.9 calls/f  class KdModelRendererComponent
+   0.007 ms/f       2.9 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Time
+---- 293.9 fps (3.40 ms/frame) ----
+   1.812 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.488 ms/f    1101.8 calls/f  Renderer.Draw (ModelRenderer)
+   0.506 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.497 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.201 ms/f       1.0 calls/f  [Frame] Present
+   0.169 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.122 ms/f       2.0 calls/f  class Player
+   0.081 ms/f      10.0 calls/f  class Tank
+   0.078 ms/f     145.7 calls/f  class KdExplodePieceComponent
+   0.066 ms/f      10.7 calls/f  class UFORing
+   0.047 ms/f     359.9 calls/f  class KdColliderComponent
+   0.041 ms/f       2.0 calls/f  class MouseController
+   0.024 ms/f     148.9 calls/f  class KdAnimationComponent
+   0.010 ms/f      10.0 calls/f  class Fighteraircraft
+   0.009 ms/f     414.0 calls/f  class KdTransformComponent
+   0.008 ms/f     367.9 calls/f  class KdModelRendererComponent
+   0.004 ms/f       2.0 calls/f  class Time
+   0.003 ms/f      14.2 calls/f  class KdVoxelAttractComponent
+   0.003 ms/f       8.0 calls/f  class Misairu
+   0.003 ms/f       2.0 calls/f  class Score
+---- 237.1 fps (4.22 ms/frame) ----
+   1.964 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.624 ms/f    1081.7 calls/f  Renderer.Draw (ModelRenderer)
+   0.694 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.546 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.231 ms/f       1.0 calls/f  [Frame] Present
+   0.185 ms/f       2.0 calls/f  class Player
+   0.183 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.095 ms/f       6.0 calls/f  class Misairu
+   0.081 ms/f      13.2 calls/f  class UFORing
+   0.078 ms/f      10.0 calls/f  class Tank
+   0.074 ms/f     137.6 calls/f  class KdExplodePieceComponent
+   0.051 ms/f       2.0 calls/f  class MouseController
+   0.048 ms/f     355.3 calls/f  class KdColliderComponent
+   0.025 ms/f     141.6 calls/f  class KdAnimationComponent
+   0.010 ms/f      10.0 calls/f  class Fighteraircraft
+   0.009 ms/f     407.4 calls/f  class KdTransformComponent
+   0.008 ms/f     361.3 calls/f  class KdModelRendererComponent
+   0.005 ms/f      20.5 calls/f  class KdVoxelAttractComponent
+   0.004 ms/f       2.0 calls/f  class Time
+   0.003 ms/f       2.0 calls/f  class Score
+---- 206.9 fps (4.83 ms/frame) ----
+   2.535 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.151 ms/f    1041.2 calls/f  Renderer.Draw (ModelRenderer)
+   0.672 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.571 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.242 ms/f       1.0 calls/f  [Frame] Present
+   0.195 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.151 ms/f       2.0 calls/f  class Player
+   0.084 ms/f      12.4 calls/f  class UFORing
+   0.078 ms/f     125.0 calls/f  class KdExplodePieceComponent
+   0.072 ms/f      10.0 calls/f  class Tank
+   0.055 ms/f      10.0 calls/f  class Fighteraircraft
+   0.054 ms/f       2.0 calls/f  class MouseController
+   0.052 ms/f     342.0 calls/f  class KdColliderComponent
+   0.043 ms/f       5.9 calls/f  class Misairu
+   0.026 ms/f     129.2 calls/f  class KdAnimationComponent
+   0.010 ms/f     394.0 calls/f  class KdTransformComponent
+   0.009 ms/f     347.9 calls/f  class KdModelRendererComponent
+   0.006 ms/f      24.0 calls/f  class KdVoxelAttractComponent
+   0.005 ms/f       2.1 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Time
+---- 196.5 fps (5.09 ms/frame) ----
+   2.531 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.180 ms/f     969.5 calls/f  Renderer.Draw (ModelRenderer)
+   0.694 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.580 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.235 ms/f       1.0 calls/f  [Frame] Present
+   0.163 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.143 ms/f       2.0 calls/f  class Player
+   0.136 ms/f      10.0 calls/f  class Tank
+   0.078 ms/f       2.0 calls/f  class MouseController
+   0.066 ms/f      10.7 calls/f  class UFORing
+   0.062 ms/f     103.0 calls/f  class KdExplodePieceComponent
+   0.056 ms/f      10.0 calls/f  class Fighteraircraft
+   0.047 ms/f     318.3 calls/f  class KdColliderComponent
+   0.023 ms/f     107.0 calls/f  class KdAnimationComponent
+   0.009 ms/f     370.1 calls/f  class KdTransformComponent
+   0.008 ms/f     324.0 calls/f  class KdModelRendererComponent
+   0.006 ms/f      24.7 calls/f  class KdVoxelAttractComponent
+   0.005 ms/f       1.9 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Score
+---- 212.4 fps (4.71 ms/frame) ----
+   2.738 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.408 ms/f     890.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.545 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.435 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.229 ms/f       1.0 calls/f  [Frame] Present
+   0.115 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.088 ms/f      10.0 calls/f  class Tank
+   0.058 ms/f       2.0 calls/f  class MouseController
+   0.052 ms/f      83.3 calls/f  class KdExplodePieceComponent
+   0.049 ms/f       8.0 calls/f  class Misairu
+   0.044 ms/f     289.4 calls/f  class KdColliderComponent
+   0.032 ms/f       4.9 calls/f  class UFORing
+   0.020 ms/f      85.4 calls/f  class KdAnimationComponent
+   0.012 ms/f       8.7 calls/f  class Fighteraircraft
+   0.009 ms/f     343.5 calls/f  class KdTransformComponent
+   0.008 ms/f       2.0 calls/f  class Player
+   0.008 ms/f     297.4 calls/f  class KdModelRendererComponent
+   0.007 ms/f      26.1 calls/f  class KdVoxelAttractComponent
+   0.004 ms/f       2.0 calls/f  class Time
+   0.004 ms/f       2.0 calls/f  class Score
+---- 246.4 fps (4.06 ms/frame) ----
+   2.337 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   2.051 ms/f     769.6 calls/f  Renderer.Draw (ModelRenderer)
+   0.474 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.392 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.216 ms/f       1.0 calls/f  [Frame] Present
+   0.215 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.192 ms/f       1.9 calls/f  class Laser
+   0.065 ms/f      11.9 calls/f  class Tank
+   0.044 ms/f       2.0 calls/f  class Player
+   0.042 ms/f       2.0 calls/f  class MouseController
+   0.037 ms/f     249.2 calls/f  class KdColliderComponent
+   0.037 ms/f       2.0 calls/f  class ObjNum
+   0.026 ms/f      43.2 calls/f  class KdExplodePieceComponent
+   0.016 ms/f      48.9 calls/f  class KdAnimationComponent
+   0.007 ms/f     303.2 calls/f  class KdTransformComponent
+   0.007 ms/f       8.0 calls/f  class Fighteraircraft
+   0.006 ms/f     257.1 calls/f  class KdModelRendererComponent
+   0.004 ms/f       2.0 calls/f  class Time
+   0.003 ms/f       1.9 calls/f  class Bom
+   0.003 ms/f       2.0 calls/f  class Score
+---- 253.7 fps (3.94 ms/frame) ----
+   2.214 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   1.934 ms/f     741.2 calls/f  Renderer.Draw (ModelRenderer)
+   0.456 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.445 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.243 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.224 ms/f       2.0 calls/f  class Laser
+   0.204 ms/f       1.0 calls/f  [Frame] Present
+   0.102 ms/f      12.0 calls/f  class Tank
+   0.070 ms/f       8.0 calls/f  class Fighteraircraft
+   0.044 ms/f       2.0 calls/f  class MouseController
+   0.036 ms/f       8.0 calls/f  class Misairu
+   0.034 ms/f     237.5 calls/f  class KdColliderComponent
+   0.020 ms/f      31.4 calls/f  class KdExplodePieceComponent
+   0.015 ms/f      37.1 calls/f  class KdAnimationComponent
+   0.007 ms/f     293.6 calls/f  class KdTransformComponent
+   0.007 ms/f       2.0 calls/f  class Player
+   0.006 ms/f     247.5 calls/f  class KdModelRendererComponent
+   0.004 ms/f       1.7 calls/f  class Bom
+   0.004 ms/f       2.0 calls/f  class Time
+   0.002 ms/f       2.0 calls/f  class Score
+---- 638.9 fps (1.57 ms/frame) ----
+   0.828 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.477 ms/f     687.5 calls/f  Renderer.Draw (ModelRenderer)
+   0.257 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.168 ms/f       1.0 calls/f  [Frame] Present
+   0.092 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.033 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.020 ms/f       0.2 calls/f  class Laser
+   0.014 ms/f       1.5 calls/f  class Misairu
+   0.009 ms/f       0.4 calls/f  class MouseController
+   0.009 ms/f       2.2 calls/f  class Tank
+   0.005 ms/f      41.1 calls/f  class KdColliderComponent
+   0.004 ms/f       1.5 calls/f  class Fighteraircraft
+   0.002 ms/f       3.6 calls/f  class KdExplodePieceComponent
+   0.002 ms/f       4.6 calls/f  class KdAnimationComponent
+   0.002 ms/f      60.1 calls/f  class KdTransformComponent
+   0.001 ms/f       1.2 calls/f  class Pouse
+   0.001 ms/f       1.6 calls/f  class Button
+   0.001 ms/f       0.4 calls/f  class Player
+   0.001 ms/f      42.7 calls/f  class KdModelRendererComponent
+   0.001 ms/f       0.5 calls/f  class Bom
+---- 826.4 fps (1.21 ms/frame) ----
+   0.560 ms/f       1.0 calls/f  [Frame] Rendering (描画全体)
+   0.242 ms/f       1.0 calls/f  [Frame] Present
+   0.216 ms/f       1.0 calls/f  [Frame] CollectGameObjects
+   0.188 ms/f     684.0 calls/f  Renderer.Draw (ModelRenderer)
+   0.035 ms/f       1.0 calls/f  [Frame] Scene.Update (全コンポーネント)
+   0.008 ms/f       1.0 calls/f  [Frame] Scene.LateUpdate (全コンポーネント)
+   0.002 ms/f       2.0 calls/f  class Button
+   0.001 ms/f       1.0 calls/f  class KdColorTween
+   0.001 ms/f       1.0 calls/f  class KdTransformTween
+   0.000 ms/f      11.0 calls/f  class KdTransformComponent
+   0.000 ms/f       2.0 calls/f  class KdTweenController
+   0.000 ms/f       1.0 calls/f  class Pouse
+   0.000 ms/f       1.0 calls/f  class KdCameraComponent
+   0.000 ms/f       4.0 calls/f  class KdSpriteImage
+   0.000 ms/f       2.0 calls/f  class KdSoundComponent
+   0.000 ms/f       2.0 calls/f  class KdTextComponent
+   0.000 ms/f       1.0 calls/f  class KdEffectComponent
+   0.000 ms/f       1.0 calls/f  [Governor] level 0 (通常)

@@ -1,0 +1,1260 @@
+{
+    "Children": [
+        {
+            "Children": [
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "ffc11ce7-1062-40cd-ade9-c9ff48a4bc1d",
+                            "IgnoreParent": false,
+                            "Position": [
+                                0.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                0.25,
+                                0.5,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdSpriteImage",
+                            "Enable": true,
+                            "Guid": "d1b536e8-0ae8-4afd-ac03-b5a35d044fc4",
+                            "Material": {
+                                "MaterialData": {
+                                    "g_BaseColor": [
+                                        100.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SpriteShader",
+                                "Textures": [
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "1ede3bc6-4bb9-4ab1-ad53-8c6a1b8673e9"
+                                ]
+                            },
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Size": [
+                                1331.0,
+                                313.0
+                            ]
+                        }
+                    ],
+                    "Enable": true,
+                    "Guid": "46e41073-dcd8-449c-9f68-d618f90c1931",
+                    "Name": "ButtonOFF"
+                },
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "d5e28413-021a-473c-99f1-2c41ce283f77",
+                            "IgnoreParent": false,
+                            "Position": [
+                                0.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                0.25,
+                                0.5,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdSpriteImage",
+                            "Enable": true,
+                            "Guid": "c6a64083-e02c-41fa-a07e-13bb2b0b1680",
+                            "Material": {
+                                "MaterialData": {
+                                    "g_BaseColor": [
+                                        0.0,
+                                        100.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SpriteShader",
+                                "Textures": [
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "1ede3bc6-4bb9-4ab1-ad53-8c6a1b8673e9"
+                                ]
+                            },
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Size": [
+                                1331.0,
+                                313.0
+                            ]
+                        }
+                    ],
+                    "Enable": false,
+                    "Guid": "5010785d-220c-46eb-ae49-0687885ff30f",
+                    "Name": "Button_ON"
+                },
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "a7289e93-01a2-412f-87dd-0b8cb08373b2",
+                            "IgnoreParent": false,
+                            "Position": [
+                                0.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdTextComponent",
+                            "Color": [
+                                0.0,
+                                1.0,
+                                1.0,
+                                1.0
+                            ],
+                            "Enable": true,
+                            "FontGuid": "4ffef72c-2429-438a-9e59-0b6e24ad98ff",
+                            "FontSize": 72.0,
+                            "Guid": "c6de6494-723c-4290-8686-786df22cfd2a",
+                            "Material": {
+                                "CustomShaderGuid": "2f98f0fb-ff58-4e8a-92e3-f39b02ff414a",
+                                "MaterialData": {
+                                    "OutlineColor": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ],
+                                    "OutlineWidth": 0.5,
+                                    "_padding": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SDFTextShader",
+                                "Textures": [
+                                    "37b29b0d-829a-44fd-9189-d5675784b9ec",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "37b29b0d-829a-44fd-9189-d5675784b9ec"
+                                ]
+                            },
+                            "OutlineColor": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "OutlineWidth": 0.5,
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Text": "Start"
+                        }
+                    ],
+                    "Enable": true,
+                    "Guid": "0511163e-c2cf-43cf-bc5d-6c5e89f14530",
+                    "Name": "Text"
+                }
+            ],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "d48afe59-3113-41d7-bef9-9b3e0e1fdf90",
+                    "IgnoreParent": false,
+                    "Position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "Button",
+                    "Enable": true,
+                    "Guid": "4b05adef-b73b-4b59-81a5-9a4b38795f99",
+                    "m_off": {
+                        "TargetGuid": "46e41073-dcd8-449c-9f68-d618f90c1931"
+                    },
+                    "m_on": {
+                        "TargetGuid": ""
+                    },
+                    "m_onButtonSound": {
+                        "TargetGuid": "c30b5a73-327e-4795-b3a0-03109502167e"
+                    }
+                },
+                {
+                    "ClassName": "KdSoundComponent",
+                    "Enable": true,
+                    "Guid": "c30b5a73-327e-4795-b3a0-03109502167e",
+                    "ManagedSounds": [
+                        {
+                            "AssetGuid": "021de69d-5b94-45cf-abc7-57a4c3ff711d",
+                            "Id": "Push"
+                        }
+                    ]
+                }
+            ],
+            "Enable": true,
+            "Guid": "b4bf0570-e251-4954-8c48-568921e0475e",
+            "Name": "Start"
+        },
+        {
+            "Children": [
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "ce82321e-a081-4014-8f45-d1fa997104a5",
+                            "IgnoreParent": false,
+                            "Position": [
+                                600.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                0.25,
+                                0.5,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdSpriteImage",
+                            "Enable": true,
+                            "Guid": "2b3951ec-cb55-4e6c-a468-a4445980ef4b",
+                            "Material": {
+                                "MaterialData": {
+                                    "g_BaseColor": [
+                                        100.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SpriteShader",
+                                "Textures": [
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "1ede3bc6-4bb9-4ab1-ad53-8c6a1b8673e9"
+                                ]
+                            },
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Size": [
+                                1331.0,
+                                313.0
+                            ]
+                        }
+                    ],
+                    "Enable": true,
+                    "Guid": "c835d258-7d2e-4df3-bcb2-77608b38d8b8",
+                    "Name": "ButtonOFF"
+                },
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "d03a56a3-9b6c-4e28-a978-5270c7c8d749",
+                            "IgnoreParent": false,
+                            "Position": [
+                                600.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                0.25,
+                                0.5,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdSpriteImage",
+                            "Enable": true,
+                            "Guid": "8c4ed3a5-0c55-455e-94e1-e75cd7d5e536",
+                            "Material": {
+                                "MaterialData": {
+                                    "g_BaseColor": [
+                                        0.0,
+                                        100.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SpriteShader",
+                                "Textures": [
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "1ede3bc6-4bb9-4ab1-ad53-8c6a1b8673e9"
+                                ]
+                            },
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Size": [
+                                1331.0,
+                                313.0
+                            ]
+                        }
+                    ],
+                    "Enable": false,
+                    "Guid": "57c4ccdd-d120-47cf-81c6-2280b1a2dab9",
+                    "Name": "Button_ON"
+                },
+                {
+                    "Children": [],
+                    "Components": [
+                        {
+                            "ClassName": "KdTransformComponent",
+                            "Enable": true,
+                            "Guid": "70fecb5c-7da7-4668-888c-885c9ccfc583",
+                            "IgnoreParent": false,
+                            "Position": [
+                                600.0,
+                                300.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        {
+                            "ClassName": "KdTextComponent",
+                            "Color": [
+                                0.49803921580314636,
+                                1.0,
+                                0.0,
+                                1.0
+                            ],
+                            "Enable": true,
+                            "FontGuid": "4ffef72c-2429-438a-9e59-0b6e24ad98ff",
+                            "FontSize": 72.0,
+                            "Guid": "78d3cd9e-1a9a-4cf8-afa3-f4c93eff7118",
+                            "Material": {
+                                "CustomShaderGuid": "2f98f0fb-ff58-4e8a-92e3-f39b02ff414a",
+                                "MaterialData": {
+                                    "OutlineColor": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ],
+                                    "OutlineWidth": 0.5,
+                                    "_padding": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                "Name": "",
+                                "Shader": "SDFTextShader",
+                                "Textures": [
+                                    "37b29b0d-829a-44fd-9189-d5675784b9ec",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "",
+                                    "37b29b0d-829a-44fd-9189-d5675784b9ec"
+                                ]
+                            },
+                            "OutlineColor": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                1.0
+                            ],
+                            "OutlineWidth": 0.5,
+                            "Pivot": [
+                                0.5,
+                                0.5
+                            ],
+                            "Text": "Exit"
+                        }
+                    ],
+                    "Enable": true,
+                    "Guid": "44e72361-ce75-45fd-9468-e90cada9a9cd",
+                    "Name": "Text"
+                }
+            ],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "30da392d-bf4a-4386-af72-ffcd21c3071a",
+                    "IgnoreParent": false,
+                    "Position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "Button",
+                    "Enable": true,
+                    "Guid": "057aae36-55bd-4b40-a083-93b5176f0a4e",
+                    "m_off": {
+                        "TargetGuid": "c835d258-7d2e-4df3-bcb2-77608b38d8b8"
+                    },
+                    "m_on": {
+                        "TargetGuid": ""
+                    },
+                    "m_onButtonSound": {
+                        "TargetGuid": "c30b5a73-327e-4795-b3a0-03109502167e"
+                    }
+                }
+            ],
+            "Enable": true,
+            "Guid": "d75f1ca4-583e-4c7a-965a-9e2c68368c61",
+            "Name": "Exit"
+        }
+    ],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "d7121d89-0def-4122-a327-26ddd9581a6c",
+            "IgnoreParent": false,
+            "Position": [
+                960.0,
+                525.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.25,
+                1.25,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdSpriteImage",
+            "Enable": true,
+            "Guid": "553c60a1-2203-4e41-97d1-44e3a93512dc",
+            "Material": {
+                "MaterialData": {
+                    "g_BaseColor": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Name": "",
+                "Shader": "SpriteShader",
+                "Textures": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "886331dc-4b29-4f73-a24d-1cafba5f8af1"
+                ]
+            },
+            "Pivot": [
+                0.5,
+                0.5
+            ],
+            "Size": [
+                1536.0,
+                1024.0
+            ]
+        },
+        {
+            "ClassName": "Title",
+            "Enable": true,
+            "Guid": "98cb93c5-c315-4d49-874e-775cde5ae85c",
+            "m_exit": {
+                "TargetGuid": "057aae36-55bd-4b40-a083-93b5176f0a4e"
+            },
+            "m_gameScene": {
+                "TargetAssetGuid": "41cdbee4-58c1-4341-9568-8d2829c2625e"
+            },
+            "m_start": {
+                "TargetGuid": "4b05adef-b73b-4b59-81a5-9a4b38795f99"
+            }
+        }
+    ],
+    "Enable": true,
+    "Guid": "5d5a9902-7a97-4eef-baf2-2ca7c274db5e",
+    "Name": "Title"
+}

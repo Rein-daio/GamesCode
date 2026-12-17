@@ -1,0 +1,57 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "e649bf6f-1ad5-4705-a847-8cfe87f1925f",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "3aed2d73-a501-464d-bb06-e7eae8bead72",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/MapObject/Trash_Bin.gltf",
+            "m_modelGuid": "e19aa90e-22a0-41dc-8bb8-fe45f89bc19a"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "54bdcd21-5243-49c9-9fe2-fd5b6277f3ab",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 0.5,
+                "Height": 1.0,
+                "Offset": [
+                    0.0,
+                    0.5,
+                    0.0
+                ],
+                "Tags": 4294967288,
+                "Width": 0.5
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "68510730-8322-4d68-9621-44e2da00e95a",
+    "Name": "Trash_Bin",
+    "Serializable": true
+}

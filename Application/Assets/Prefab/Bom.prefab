@@ -1,0 +1,82 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "c07268a7-bec4-4c29-8be8-b4edb2d4cfcc",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                3.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                11.596933364868164,
+                11.596933364868164,
+                11.596933364868164
+            ]
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "68154783-977e-4694-a1f3-71b61947e030",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Height": 2.0,
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Radius": 3.0,
+                "Tags": 4294967281
+            },
+            "ShapeId": 2
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "f29391ff-6713-4c23-925e-f4140a6789fd",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/Effect/Bom2.gltf",
+            "m_modelGuid": "9eb12d29-a289-4530-beba-d834ecf2562a"
+        },
+        {
+            "ClassName": "Bom",
+            "Enable": true,
+            "Guid": "10e8b596-bd07-405e-8cef-38305abdd8ff",
+            "m_animationComponent": {
+                "TargetGuid": "abacba44-4b28-4567-8dff-df4440799b30"
+            },
+            "m_damage": 2.0,
+            "m_damageArea": {
+                "TargetGuid": "68154783-977e-4694-a1f3-71b61947e030"
+            },
+            "m_explodeTimerMax": 1.0
+        },
+        {
+            "Animations": [
+                {
+                    "Guid": "bfcc60ee-4e9b-4530-91ad-79842046fff8",
+                    "IsLoop": false,
+                    "Speed": 50.0
+                }
+            ],
+            "ClassName": "KdAnimationComponent",
+            "Enable": true,
+            "Guid": "abacba44-4b28-4567-8dff-df4440799b30",
+            "PositionScale": 1.0
+        }
+    ],
+    "Enable": true,
+    "Guid": "8f233650-b140-4a26-ac88-38c5b44620a8",
+    "Name": "Bom",
+    "Serializable": true
+}

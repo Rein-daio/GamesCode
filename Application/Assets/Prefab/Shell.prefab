@@ -1,0 +1,50 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "44d3da2e-717e-4e26-9651-5f178971d557",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                2388.9541015625
+            ],
+            "Rotation": [
+                -0.0,
+                0.0,
+                -0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "201102f5-f310-407e-a892-e88ac7d56fdb",
+            "Materials": [],
+            "m_assetPath": "Assets\\Models\\Tank\\shell.gltf",
+            "m_modelGuid": "db069b76-6a9a-4784-819f-cf2d61d09db2"
+        },
+        {
+            "BomPrefab": {
+                "TargetAssetGuid": "f89348ca-e55f-4fbc-b69b-0cbbcd69fb1f"
+            },
+            "ClassName": "Misairu",
+            "Enable": true,
+            "Guid": "c907a822-5e75-4c52-9d4b-98c0b40a8d55",
+            "HomingMode": 1,
+            "LifeTime": 3.0,
+            "Speed": 75.0
+        }
+    ],
+    "Enable": true,
+    "Guid": "c9d76509-c993-48ea-b3d3-db1116d95af8",
+    "Name": "Shell",
+    "Serializable": true
+}

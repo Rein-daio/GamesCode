@@ -1,0 +1,57 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "70ce3d12-1864-4ea2-a7c1-52929803da3c",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                0.25,
+                0.25,
+                0.25
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "5891aca9-b369-49ea-9305-89f0e3ede31e",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/MapObject/Pool.gltf",
+            "m_modelGuid": "7268f91f-b5d8-4cb4-8b89-17cf13e3bc37"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "35a7e016-2e9a-43d7-ba1e-fc746a9dff0a",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 5.0,
+                "Height": 8.0,
+                "Offset": [
+                    0.0,
+                    4.0,
+                    0.0
+                ],
+                "Tags": 4294967288,
+                "Width": 5.0
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "1a7ac0a0-7b6d-442e-8baf-cb19f9da2bc4",
+    "Name": "Pool",
+    "Serializable": true
+}

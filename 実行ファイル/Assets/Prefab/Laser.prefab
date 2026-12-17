@@ -1,0 +1,120 @@
+{
+    "Children": [
+        {
+            "Children": [],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "f3b62fba-5fa3-49dc-a464-7b5da244b129",
+                    "IgnoreParent": false,
+                    "Position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        10.0,
+                        10.0,
+                        10.0
+                    ]
+                },
+                {
+                    "ClassName": "KdModelRendererComponent",
+                    "Enable": true,
+                    "Guid": "6a31c3eb-0287-464b-b177-c58420b3ebd8",
+                    "Materials": [],
+                    "m_assetPath": "Assets/Models/Effect/LaserE.gltf",
+                    "m_modelGuid": "40b99134-ba93-442d-bbda-4b1efeab5d54"
+                },
+                {
+                    "ClassName": "KdColliderComponent",
+                    "Enable": true,
+                    "Guid": "6051ce20-2675-4063-aba4-cd5d630ada7c",
+                    "IsTrigger": true,
+                    "ShapeData": {
+                        "Height": 1,
+                        "Offset": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Radius": 0.75,
+                        "Tags": 4294967284
+                    },
+                    "ShapeId": 2
+                },
+                {
+                    "Animations": [
+                        {
+                            "Guid": "8ad68c19-c467-4609-97ec-1ee8f42f7b18",
+                            "IsLoop": false,
+                            "Speed": 25.0
+                        }
+                    ],
+                    "ClassName": "KdAnimationComponent",
+                    "Enable": true,
+                    "Guid": "48cad6bc-25c0-4da9-ab5f-3f7a44b97f8a",
+                    "PositionScale": 1.0
+                }
+            ],
+            "Enable": true,
+            "Guid": "d6c8538e-8d54-40ff-85af-ee96892ffb69",
+            "Name": "LaserE",
+            "Serializable": true
+        }
+    ],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "5d009161-e73e-4e54-8640-d733500c395a",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                3.0,
+                0.0
+            ],
+            "Rotation": [
+                -0.0,
+                0.0,
+                -0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "Laser",
+            "Enable": true,
+            "Guid": "414b1fac-f3a9-4961-b85c-1b99a381c472",
+            "durationPerHit": 0.15000000596046448,
+            "extendSpeed": 360.0,
+            "fadeTime": 1.0,
+            "maxLength": 999.0,
+            "minDuration": 1.0,
+            "thickness": 100.0
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "ad68e35a-32e2-4b1e-a519-146ca66557f3",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/Effect/Laser.gltf",
+            "m_modelGuid": "1bd1c068-4abc-482e-bcd8-e19b78c94ccb"
+        }
+    ],
+    "Enable": true,
+    "Guid": "602e7072-2a9f-450e-b87d-e7144dd93778",
+    "Name": "LaserBase",
+    "Serializable": true
+}

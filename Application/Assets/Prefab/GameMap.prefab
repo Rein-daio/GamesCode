@@ -1,0 +1,47 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "0d69da2f-7877-43fc-92eb-02ef2e5e31f0",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "GameScene",
+            "Enable": true,
+            "GameMapIndex": -1,
+            "Guid": "bca67f5b-4f55-480f-8ca9-f2d3ea7243fc",
+            "MapPrefabCount": 2,
+            "MapPrefab_0": {
+                "TargetAssetGuid": "f444f7de-c4d1-4421-8311-b280008ec10b"
+            },
+            "MapPrefab_1": {
+                "TargetAssetGuid": "db85dc12-e3e4-4b88-9e9c-ae376102f20f"
+            },
+            "TutorialMapPrefab": {
+                "TargetAssetGuid": "b8e4c068-bfd8-49b9-927d-9ae8f2b51e5b"
+            }
+        }
+    ],
+    "Enable": true,
+    "Guid": "dc82e4aa-ae41-4250-81c3-287f60d686f3",
+    "Name": "GameMap",
+    "Serializable": true
+}

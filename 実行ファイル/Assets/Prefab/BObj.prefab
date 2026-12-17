@@ -1,0 +1,57 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "53033cf2-218c-4f2d-9ac2-fcc1a53b67f1",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "202e738a-5ecb-41b0-814f-7a423f9a3cb1",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/MapObject/Bench.gltf",
+            "m_modelGuid": "78eee443-0d35-4321-9220-e2ad00752c92"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "4dbc1419-a004-4136-9a79-785896842c8e",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 1.0,
+                "Height": 1.0,
+                "Offset": [
+                    0.0,
+                    0.5,
+                    0.0
+                ],
+                "Tags": 4294967288,
+                "Width": 2.0
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "87c6aa64-18e5-456f-b39d-a155077919fd",
+    "Name": "Bench",
+    "Serializable": true
+}

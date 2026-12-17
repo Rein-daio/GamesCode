@@ -1,0 +1,70 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "4abe996a-a360-45ca-b58a-d8d698dc4f82",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Animations": [
+                {
+                    "Guid": "277ce4cf-d0fe-4f94-8f82-ac264a8d11fd",
+                    "IsLoop": false,
+                    "Speed": 50.0
+                }
+            ],
+            "ClassName": "KdAnimationComponent",
+            "Enable": true,
+            "Guid": "3080753f-f45f-4a0a-b38c-43e2f6f03278",
+            "PositionScale": 1.0
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "4c74985d-dd99-4f9f-a3e9-1a8a15db4bd0",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/VoxelCube/VoxelCube.gltf",
+            "m_modelGuid": "2fe78470-cc80-485f-bf2e-bd07484a2050"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "b8117636-8c0a-428f-8805-0fe55f9d4236",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 2.0,
+                "Height": 2.0,
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967288,
+                "Width": 2.0
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "62ecfc76-e1a2-4db2-87f1-91e046922258",
+    "Name": "VoxelPiece",
+    "Serializable": true
+}

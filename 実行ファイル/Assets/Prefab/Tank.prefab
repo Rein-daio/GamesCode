@@ -1,0 +1,86 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "db1fcb72-1ea0-4db1-a448-d264bfbf6f1e",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                -0.0,
+                0.0,
+                -0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "d0e5f61b-ed66-4183-9d67-07aaf2ddcce1",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/Tank/Tank.gltf",
+            "m_modelGuid": "235a63fd-72d0-4f9d-af09-c9182b36931c"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "43221bf1-d7e6-4461-8242-848606f96518",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 1.0,
+                "Height": 1.0,
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967295,
+                "Width": 1.0
+            },
+            "ShapeId": 0
+        },
+        {
+            "AttackStopDistance": 50.0,
+            "BodyTurnSpeedDeg": 15.0,
+            "ClassName": "Tank",
+            "DetectRange": 200.0,
+            "Enable": true,
+            "FireAimToleranceDeg": 5.0,
+            "FireInterval": 3.0,
+            "FireRange": 100.0,
+            "FlashColor": [
+                1.0,
+                0.20000000298023224,
+                0.20000000298023224,
+                1.0
+            ],
+            "FlashDuration": 5.0,
+            "Guid": "1024de7a-3cfc-4928-9c00-db096f29f00e",
+            "HP": 100,
+            "LostDuration": 5.0,
+            "MoveSpeed": 50.0,
+            "NodeReachRadius": 4.0,
+            "ShellPrefab": {
+                "TargetAssetGuid": "64e520ab-dbc7-4949-a862-1cb7a304cfed"
+            },
+            "TrackHalfWidth": 1.7799999713897705,
+            "VoxelDropCount": 50,
+            "VoxelDropRadius": 6.0,
+            "VoxelExplodePower": 8.0
+        }
+    ],
+    "Enable": true,
+    "Guid": "e56349a4-15c7-4f69-a152-05302d645108",
+    "Name": "TankEnemy",
+    "Serializable": true
+}

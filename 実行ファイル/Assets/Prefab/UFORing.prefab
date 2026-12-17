@@ -1,0 +1,64 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "a9439675-7d4f-4cea-ad00-559878476ea0",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                199.5,
+                0.0
+            ],
+            "Rotation": [
+                -0.0,
+                -8.881782608814476e-16,
+                -0.0,
+                1.0
+            ],
+            "Scale": [
+                0.10000000149011612,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "29bfcd8f-0488-4c10-a5ac-503d7912bd6f",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/UFO/UFORing.gltf",
+            "m_modelGuid": "1e2c2116-df48-497f-9c4f-b6b7a5248604"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "1fcbca27-466c-439c-8e18-c83470d25bf9",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 1.5,
+                "Height": 5,
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967280,
+                "Width": 1.5
+            },
+            "ShapeId": 0
+        },
+        {
+            "ClassName": "UFORing",
+            "Enable": true,
+            "Guid": "b9ecd36d-3963-4710-91fb-e45538294205",
+            "m_ringCol": {
+                "TargetGuid": "1fcbca27-466c-439c-8e18-c83470d25bf9"
+            }
+        }
+    ],
+    "Enable": true,
+    "Guid": "dac8c122-d229-429e-afaf-e4957af72a91",
+    "Name": "UFORing"
+}

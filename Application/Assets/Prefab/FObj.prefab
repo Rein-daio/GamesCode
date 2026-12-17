@@ -1,0 +1,57 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "2f2505fc-d720-466d-981e-eae41ae13947",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "42bdc71e-3c6a-4063-a3f6-ff0ebc8e151b",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/MapObject/Fire_Hydrant.gltf",
+            "m_modelGuid": "a2c5a58f-fbbc-4161-bcb4-6c0cf360ff19"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "f3af86bd-e60b-4391-b165-6d0c2bff8132",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 0.5,
+                "Height": 1.0,
+                "Offset": [
+                    0.0,
+                    0.5,
+                    0.0
+                ],
+                "Tags": 4294967288,
+                "Width": 0.5
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "b6df4e9b-a1d7-457e-b5e9-99c4c1cffd4c",
+    "Name": "Fire_Hydrant",
+    "Serializable": true
+}

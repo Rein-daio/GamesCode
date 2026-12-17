@@ -1,0 +1,65 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "82a566d4-2f37-4336-8056-ee014b7ddb3c",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "6dffa31b-a44e-4441-8050-89e853346393",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/Fighter aircraft/Fighteraircraft.gltf",
+            "m_modelGuid": "585a96b7-6298-40ce-9fba-1050dd970b8f"
+        },
+        {
+            "ClassName": "Fighteraircraft",
+            "Enable": true,
+            "Guid": "d5044da8-f35f-4089-a4e2-d36334ba7f42",
+            "Misairu": {
+                "TargetAssetGuid": "0419fedd-60fb-44de-9188-a765c15bdd21"
+            }
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "efeaf447-fb56-44b0-a43e-8b3a0e847f94",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Depth": 5.0,
+                "Height": 1.0,
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967295,
+                "Width": 5.0
+            },
+            "ShapeId": 0
+        }
+    ],
+    "Enable": true,
+    "Guid": "bb6097c3-dce2-4f33-8511-2da5718fb669",
+    "Name": "FEnemy",
+    "Serializable": true
+}

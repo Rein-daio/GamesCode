@@ -1,0 +1,216 @@
+{
+    "Children": [
+        {
+            "Children": [],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "19fb7861-56df-477e-b450-1415eb998dbb",
+                    "IgnoreParent": false,
+                    "Position": [
+                        -168.34490966796875,
+                        -8.824432373046875,
+                        -97.86158752441406
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "KdColliderComponent",
+                    "Enable": true,
+                    "Guid": "f7310e4f-a0c3-451e-8e3a-108f97fef3df",
+                    "IsTrigger": false,
+                    "ShapeData": {
+                        "Offset": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Tags": 4294967284
+                    },
+                    "ShapeId": 3
+                },
+                {
+                    "ClassName": "TargetObj",
+                    "Enable": true,
+                    "Guid": "26b2edaf-a66f-4c18-8424-f5b23817572f"
+                },
+                {
+                    "ClassName": "KdModelRendererComponent",
+                    "Enable": true,
+                    "Guid": "59a0033e-c703-40d1-8722-ab29aa8d6200",
+                    "Materials": [],
+                    "m_assetPath": "Assets/Models/LialMap/Tokyo/Skytree.gltf",
+                    "m_modelGuid": "2ea0f9b3-13af-453f-957b-51f63f1d7492"
+                }
+            ],
+            "Enable": true,
+            "Guid": "f76935b2-a0ac-431d-88bf-1810a53ca29b",
+            "Name": "TargetPiece",
+            "Serializable": true
+        },
+        {
+            "Children": [],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "1a8c46db-cd4b-4401-b766-b85521f65653",
+                    "IgnoreParent": false,
+                    "Position": [
+                        201.81948852539063,
+                        -8.824432373046875,
+                        120.69839477539063
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "KdColliderComponent",
+                    "Enable": true,
+                    "Guid": "53df4552-14aa-4739-a5b6-7b724364c7c9",
+                    "IsTrigger": false,
+                    "ShapeData": {
+                        "Depth": 100.0,
+                        "Height": 600.0,
+                        "Offset": [
+                            0.0,
+                            300.0,
+                            0.0
+                        ],
+                        "Tags": 4294967295,
+                        "Width": 100.0
+                    },
+                    "ShapeId": 0
+                },
+                {
+                    "ClassName": "KdModelRendererComponent",
+                    "Enable": true,
+                    "Guid": "19cde00b-b04f-4b9a-b288-46e0c2551ef0",
+                    "Materials": [],
+                    "m_assetPath": "Assets/Models/LialMap/Tokyo/Tower.gltf",
+                    "m_modelGuid": "491c6cf3-33f8-468b-9926-ee2f1e2b995f"
+                },
+                {
+                    "ClassName": "SymbolObj",
+                    "Enable": true,
+                    "Guid": "f31cd75f-a23c-4b16-b5ca-47cc393e394b"
+                }
+            ],
+            "Enable": true,
+            "Guid": "3b6ffd2d-34ed-4a3b-a31a-7ea323fa451b",
+            "Name": "SymbolPiece",
+            "Serializable": true
+        }
+    ],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "684cf647-6a82-4f83-9f5e-448f758b74a1",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdVoxelizerComponent",
+            "Enable": true,
+            "Guid": "d9b27164-38f0-4a60-aae9-4cbd0922ffe1",
+            "TargetNodePatterns": [
+                "Base",
+                "Terrain",
+                "Ground"
+            ]
+        },
+        {
+            "ClassName": "KdBreakableComponent",
+            "DivideCount": 8,
+            "Enable": true,
+            "ExplodePower": 20.0,
+            "Guid": "2c1f5791-af5a-4058-b996-5e815db8bf09",
+            "Player": {
+                "TargetGuid": ""
+            },
+            "Score": {
+                "TargetGuid": ""
+            },
+            "SubdivideLevel": 2
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "66e6ded2-0d84-4a69-b944-1eb5fdcc79a7",
+            "Materials": [],
+            "m_assetPath": "Assets/Models/LialMap/Tokyo/Tokyo.gltf",
+            "m_modelGuid": "a1ab22f0-fd1b-43b9-95df-9d359c301637"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "b3954282-210c-4442-82ed-bc446372a68a",
+            "IsTrigger": false,
+            "ShapeData": {
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967284
+            },
+            "ShapeId": 3
+        },
+        {
+            "ClassName": "MapSystem",
+            "Enable": true,
+            "Guid": "dcdae375-5601-4d58-8c55-a6edc8413edd",
+            "MapModel": {
+                "TargetGuid": "1a286514-fe43-47d6-9cab-2c6f2b0b4b33"
+            },
+            "SymbolObj": {
+                "TargetGuid": "3b6ffd2d-34ed-4a3b-a31a-7ea323fa451b"
+            },
+            "SymbolPointPattern": "SymbolPoint",
+            "TargetObj": {
+                "TargetGuid": "f76935b2-a0ac-431d-88bf-1810a53ca29b"
+            },
+            "TargetPointPattern": "TargetPoint"
+        }
+    ],
+    "Enable": true,
+    "Guid": "1a286514-fe43-47d6-9cab-2c6f2b0b4b33",
+    "Name": "Map",
+    "Serializable": true
+}

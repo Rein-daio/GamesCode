@@ -1,0 +1,52 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "7ee950eb-92f1-4105-bd5a-4d824547b032",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "RandSuckObj",
+            "Enable": true,
+            "Guid": "bd50b105-9b33-4c17-82ee-2bb6aaaaac85",
+            "RandPrefabCount": 5,
+            "RandPrefab_0": {
+                "TargetAssetGuid": "1d4a90c0-81c6-4d27-88c1-44466b06989f"
+            },
+            "RandPrefab_1": {
+                "TargetAssetGuid": "2c2ec984-c0f4-4f4a-9f37-2ea2d350e7bc"
+            },
+            "RandPrefab_2": {
+                "TargetAssetGuid": "557fd32a-8de5-4eaa-8fcb-ee1bf89fcdff"
+            },
+            "RandPrefab_3": {
+                "TargetAssetGuid": "884dce5c-4658-4073-873e-4ec173def051"
+            },
+            "RandPrefab_4": {
+                "TargetAssetGuid": "9b6f0eb7-4331-405c-bd3d-db78bec62173"
+            }
+        }
+    ],
+    "Enable": true,
+    "Guid": "c1938c27-fb68-40f2-b14c-030eee4e5a91",
+    "Name": "RandSuck",
+    "Serializable": true
+}

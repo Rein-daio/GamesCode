@@ -1,0 +1,371 @@
+{
+    "Children": [
+        {
+            "Children": [],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "a7f03725-84a1-4997-aff0-522814c91e7b",
+                    "IgnoreParent": false,
+                    "Position": [
+                        -150.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        1.5092236995697021,
+                        0.25,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "KdSpriteImage",
+                    "Enable": true,
+                    "Guid": "8bb753a0-f70f-4374-b7fc-3b21ab1ad979",
+                    "Material": {
+                        "MaterialData": {
+                            "g_BaseColor": [
+                                1.0,
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "Name": "",
+                        "Shader": "SpriteShader",
+                        "Textures": [
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "30e1b7d1-64f7-46f9-922b-cad283fd48ab"
+                        ]
+                    },
+                    "Pivot": [
+                        0.0,
+                        0.5
+                    ],
+                    "Size": [
+                        102.5,
+                        110.0
+                    ]
+                }
+            ],
+            "Enable": true,
+            "Guid": "73b05f74-4b4c-4224-903a-2c15c50a8858",
+            "Name": "Flame",
+            "Serializable": true
+        },
+        {
+            "Children": [],
+            "Components": [
+                {
+                    "ClassName": "KdTransformComponent",
+                    "Enable": true,
+                    "Guid": "1718e750-bd1a-4e28-949a-d0c0bf1e5df9",
+                    "IgnoreParent": false,
+                    "Position": [
+                        -145.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "Scale": [
+                        0.0,
+                        0.25,
+                        1.0
+                    ]
+                },
+                {
+                    "ClassName": "KdSpriteImage",
+                    "Enable": true,
+                    "Guid": "b664802e-fd11-4766-913b-b42224e6cca8",
+                    "Material": {
+                        "MaterialData": {
+                            "g_BaseColor": [
+                                1.0,
+                                0.5,
+                                0.0,
+                                1.0
+                            ]
+                        },
+                        "Name": "",
+                        "Shader": "SpriteShader",
+                        "Textures": [
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "",
+                            "dcfc1390-24a7-409b-850b-c34924048a98"
+                        ]
+                    },
+                    "Pivot": [
+                        0.0,
+                        0.5
+                    ],
+                    "Size": [
+                        280.0,
+                        60.0
+                    ]
+                }
+            ],
+            "Enable": true,
+            "Guid": "02f63b9b-dab3-4b59-b678-f3a77decfefa",
+            "Name": "Par",
+            "Serializable": true
+        }
+    ],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "81d71606-47fc-4267-bb47-e082ca23dd06",
+            "IgnoreParent": false,
+            "Position": [
+                1000.0,
+                100.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "Gauge",
+            "Enable": true,
+            "Guid": "9300fe39-91c4-493f-8374-3f7ce67d65b9",
+            "m_fillFlame": {
+                "TargetGuid": "73b05f74-4b4c-4224-903a-2c15c50a8858"
+            },
+            "m_fillGauge": {
+                "TargetGuid": "02f63b9b-dab3-4b59-b678-f3a77decfefa"
+            },
+            "m_par": 0.0,
+            "m_parMax": 1.0
+        },
+        {
+            "ClassName": "Charge",
+            "Enable": true,
+            "GaugeFrame": {
+                "TargetGuid": "73b05f74-4b4c-4224-903a-2c15c50a8858"
+            },
+            "Guid": "1679a0e0-759a-4351-8f1b-1be687d91605"
+        }
+    ],
+    "Enable": true,
+    "Guid": "c0d98850-3cd7-4675-ba1c-c721b747f1bc",
+    "Name": "ChargeGauge",
+    "Serializable": true
+}

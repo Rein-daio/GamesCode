@@ -1,0 +1,106 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "684cf647-6a82-4f83-9f5e-448f758b74a1",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "AnchorToGround": true,
+            "BreakAllBudgetMs": 4.0,
+            "BreakAllMaxPerFrame": 300,
+            "BreakAllPieceStride": 3,
+            "ClassName": "KdBreakableComponent",
+            "DebrisBudgetMs": 6.0,
+            "DebrisEnable": true,
+            "DebrisLifeTime": 8.0,
+            "DebrisMaxLive": 400,
+            "DebrisShards": 6,
+            "DebrisSpeedScale": 1.0,
+            "DebrisThickness": 0.30000001192092896,
+            "DivideCount": 8,
+            "Enable": true,
+            "EnableIslandDetach": true,
+            "ExplodePower": 20.0,
+            "Guid": "2c1f5791-af5a-4058-b996-5e815db8bf09",
+            "HitRangeRatio": 1.0,
+            "MinDetachedIslandVoxels": 1,
+           "Player": {
+                "TargetGuid": "",
+                "TargetName": "Player"
+            },
+            "Score": {
+                "TargetGuid": "",
+                "TargetName": "Num"
+            },
+            "SubdivideLevel": 4
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "66e6ded2-0d84-4a69-b944-1eb5fdcc79a7",
+            "Materials": [],
+            "m_assetPath": "Assets\\Models\\LialMap\\American\\American.gltf",
+            "m_modelGuid": "e9233836-806a-49e1-bec2-deb210ff0886"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "b3954282-210c-4442-82ed-bc446372a68a",
+            "IsTrigger": false,
+            "ShapeData": {
+                "Offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Tags": 4294967286
+            },
+            "ShapeId": 3
+        },
+        {
+            "ClassName": "MapSystem",
+            "Enable": true,
+            "Guid": "dcdae375-5601-4d58-8c55-a6edc8413edd",
+            "MapModel": {
+                "TargetGuid": "1a286514-fe43-47d6-9cab-2c6f2b0b4b33"
+            }
+        },
+        {
+            "ActiveRangeScale": 1.5,
+            "ClassName": "KdVoxelizerComponent",
+            "Enable": true,
+            "Guid": "87be390c-c7f2-44ac-addd-f616642f9284",
+            "TargetNodePatterns": [
+                "Base",
+                "Terrain",
+                "Ground"
+            ],
+            "UseAutoVoxelSize": true,
+            "VoxelPiecePrefabGuid": "a994611b-f9d2-49ce-be49-8449e119ab91",
+            "VoxelSize": 1000.0
+        }
+    ],
+    "Enable": true,
+    "Guid": "1a286514-fe43-47d6-9cab-2c6f2b0b4b33",
+    "Name": "Map",
+    "Serializable": true
+}

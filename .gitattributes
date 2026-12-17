@@ -1,0 +1,5 @@
+*.osm.pbf filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+/Application/perf_log.txt filter=lfs diff=lfs merge=lfs -text
+/プレイ動画.mp4 filter=lfs diff=lfs merge=lfs -text
+/実行ファイル/Application.pdb filter=lfs diff=lfs merge=lfs -text

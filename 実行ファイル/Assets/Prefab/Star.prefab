@@ -1,0 +1,90 @@
+{
+    "Children": [],
+    "Components": [
+        {
+            "ClassName": "KdTransformComponent",
+            "Enable": true,
+            "Guid": "773451a6-2b5c-4b41-88c8-d34260502102",
+            "IgnoreParent": false,
+            "Position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "Scale": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "ClassName": "KdModelRendererComponent",
+            "Enable": true,
+            "Guid": "3889cd4d-e47c-41d0-979e-15ed315989bd",
+            "Materials": [
+                {
+                    "Index": 0,
+                    "MaterialData": {
+                        "g_BaseColor": [
+                            0.0,
+                            1.0,
+                            0.6932156085968018,
+                            1.0
+                        ],
+                        "g_EmissiveColor": [
+                            0.15000000596046448,
+                            0.11699999868869781,
+                            0.02250000089406967,
+                            1.0
+                        ],
+                        "g_Metallic": 0.0,
+                        "g_Smoothness": 0.0
+                    },
+                    "Name": "Debris_StarGold",
+                    "Shader": "Lit",
+                    "Textures": [
+                        "",
+                        "",
+                        "",
+                        ""
+                    ]
+                }
+            ],
+            "m_assetPath": "Assets/Models/VoxelCube/Star.gltf",
+            "m_modelGuid": "5b4c1bcf-9bbf-4ed0-b4ad-b86cfbf8e67c"
+        },
+        {
+            "ClassName": "StarBeam",
+            "Duration": 5.0,
+            "Enable": true,
+            "Guid": "e2483c47-928e-4d01-83b7-e1b28cab679d"
+        },
+        {
+            "ClassName": "KdColliderComponent",
+            "Enable": true,
+            "Guid": "08202cab-b25b-40f8-b5ef-1c518477a595",
+            "IsTrigger": true,
+            "ShapeData": {
+                "Height": 3.0,
+                "Offset": [
+                    0.0,
+                    3.0,
+                    0.0
+                ],
+                "Radius": 3.0,
+                "Tags": 4294967286
+            },
+            "ShapeId": 2
+        }
+    ],
+    "Enable": true,
+    "Guid": "395bccfd-c6b1-4dce-bc1d-a42112b99893",
+    "Name": "StarBomu",
+    "Serializable": true
+}
